@@ -11,13 +11,8 @@ import {
   Plus,
   Minus,
   ArrowRight,
-  Globe,
-  EyeOff,
-  Settings,
-  Truck,
 } from 'lucide-react';
 import { useMystixStore } from '../../store/useMystixStore';
-import { HINDI_UI_DICTIONARY } from '../../data/mystixCatalogData';
 import { AnimatedLogo, NeonButton } from '../ui/MystixPrimitives';
 
 const NAV_ITEMS = [
@@ -28,75 +23,48 @@ const NAV_ITEMS = [
 ];
 
 export const AnnouncementBar: React.FC = () => {
-  const locale = useMystixStore((s) => s.locale);
-  const setLocale = useMystixStore((s) => s.setLocale);
+  const edition = useMystixStore((s) => s.edition);
   const reducedMotion = useMystixStore((s) => s.reducedMotion);
-  const setReducedMotion = useMystixStore((s) => s.setReducedMotion);
 
   useEffect(() => {
-    if (reducedMotion) {
+    // Automatic system / store prefers-reduced-motion accessibility
+    if (reducedMotion || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
       document.documentElement.classList.add('reduce-motion');
     } else {
       document.documentElement.classList.remove('reduce-motion');
     }
   }, [reducedMotion]);
 
+  // Real launch status controls live message vs coming message
+  const isLive = Boolean(edition?.monetaryCheckoutEnabled && edition?.isPurchasable);
+
+  const announcementMessage = isLive
+    ? '✦ DROP 001 IS LIVE • THE FIRST 500 MYSTERY BOXES ✦'
+    : '✦ DROP 001 IS COMING • THE FIRST 500 MYSTERY BOXES ✦';
+
   return (
-    <div className="bg-gradient-to-r from-[#0B041A] via-[#1E0B3B] to-[#0B041A] border-b border-[#E5A95E]/30 px-3 sm:px-6 py-2 text-[11px] font-mono text-[#FDF8FF]">
-      <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2 truncate">
-          <Sparkles className="w-3.5 h-3.5 text-[#E5A95E] shrink-0" />
-          <span className="tracking-wider truncate">
-            {HINDI_UI_DICTIONARY.announcement[locale]}
-          </span>
-        </div>
+    <aside
+      aria-label="Announcement"
+      className="relative z-50 h-[36px] bg-[#0B0B18] border-b border-[#B68AFF]/20 text-[#F5F3FF] flex items-center justify-center overflow-hidden px-4 select-none shadow-[0_1px_15px_rgba(182,138,255,0.08)]"
+    >
+      {/* Subtle gaming light sweep effect across the bar */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 opacity-35 bg-[linear-gradient(90deg,transparent_0%,rgba(182,138,255,0.12)_50%,transparent_100%)] animate-shimmer"
+        style={{
+          backgroundSize: '200% 100%',
+        }}
+      />
 
-        <div className="flex items-center gap-3 ml-auto shrink-0">
-          <Link
-            to="/track-order"
-            className="hidden md:inline-flex items-center gap-1 text-[#C4B5E3] hover:text-[#00F0FF] transition-colors"
-          >
-            <Truck className="w-3 h-3" />
-            <span>TRACK ORDER</span>
-          </Link>
-
-          <button
-            type="button"
-            onClick={() => setLocale(locale === 'en' ? 'hi' : 'en')}
-            aria-label="Switch language between English and Hindi"
-            className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[#160B30] border border-[#D946EF]/35 text-[#00F0FF] hover:border-[#00F0FF]"
-          >
-            <Globe className="w-3 h-3" />
-            <span>{locale === 'en' ? 'EN / हिंदी' : 'हिंदी / EN'}</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => setReducedMotion(!reducedMotion)}
-            aria-pressed={reducedMotion}
-            className={`inline-flex items-center gap-1 px-2 py-0.5 rounded border transition-colors ${
-              reducedMotion
-                ? 'bg-[#34D399]/20 border-[#34D399] text-[#34D399]'
-                : 'bg-[#160B30] border-[#D946EF]/35 text-[#C4B5E3] hover:text-white'
-            }`}
-            title="Toggle Reduced Motion Mode"
-          >
-            <EyeOff className="w-3 h-3" />
-            <span className="hidden sm:inline">
-              {reducedMotion ? 'LOW MOTION: ON' : 'LOW MOTION'}
-            </span>
-          </button>
-
-          <Link
-            to="/admin"
-            className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[#B829FF]/25 border border-[#E5A95E]/50 text-[#FDF8FF] hover:bg-[#B829FF]/40"
-          >
-            <Settings className="w-3 h-3 text-[#E5A95E]" />
-            <span>ADMIN</span>
-          </Link>
-        </div>
+      {/* Center-aligned Announcement Message */}
+      <div className="relative z-10 flex items-center justify-center gap-2 text-center">
+        <Sparkles className="w-3.5 h-3.5 text-[#B68AFF] shrink-0" />
+        <span className="font-mono text-[10px] sm:text-[11px] md:text-xs font-semibold uppercase tracking-[0.16em] sm:tracking-[0.22em] text-[#F5F3FF] drop-shadow-[0_0_12px_rgba(182,138,255,0.35)] truncate">
+          {announcementMessage}
+        </span>
+        <Sparkles className="w-3.5 h-3.5 text-[#B68AFF] shrink-0" />
       </div>
-    </div>
+    </aside>
   );
 };
 

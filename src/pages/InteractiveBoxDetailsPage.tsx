@@ -380,9 +380,7 @@ export const InteractiveBoxDetailsPage: React.FC = () => {
                 )}
 
                 <div className="rounded-xl bg-[#080A12] border border-[rgba(160,170,210,0.16)] p-3 text-[11px] text-[#A6AEC8] font-mono">
-                  <strong className="text-[#33D9FF]">Activation Status:</strong> Real-money payment
-                  capture is disabled until final legal & processor sign-off. You can test the
-                  complete non-monetary checkout flow or join the Drop 001 launch waitlist.
+                  <strong className="text-[#33D9FF]">Drop 001 Status:</strong> Coming Soon — Join the Waitlist for early collector access, or test the interactive preview checkout.
                 </div>
               </div>
 

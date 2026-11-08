@@ -1062,8 +1062,8 @@ export const MYSTIX_FAQS: MystixFaqItem[] = [
 
 export const HINDI_UI_DICTIONARY: Record<string, { en: string; hi: string }> = {
   announcement: {
-    en: 'DROP 001 — TECH COLLECTION • 500 PHYSICAL BOXES • MONETARY CHECKOUT DISABLED PENDING LAUNCH APPROVAL',
-    hi: 'ड्रॉप 001 — टेक कलेक्शन • 500 फिजिकल बॉक्स • लॉन्च अनुमोदन तक भुगतान बंद (डेमो मोड सक्रिय)',
+    en: '✦ DROP 001 IS COMING • THE FIRST 500 MYSTERY BOXES ✦',
+    hi: '✦ ड्रॉप 001 जल्द आ रहा है • पहले 500 मिस्ट्री बॉक्स ✦',
   },
   heroHeadline: {
     en: 'THE BOX IS REAL. THE HYPE IS YOURS.',

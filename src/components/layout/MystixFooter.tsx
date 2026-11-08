@@ -182,7 +182,7 @@ export const MystixFooter: React.FC = () => {
           </div>
           <div className="flex items-center gap-2 text-[#42E8AB]">
             <CheckCircle2 className="w-3.5 h-3.5" />
-            <span>PHYSICAL E-COMMERCE • MONETARY CHECKOUT LOCKED UNTIL APPROVAL</span>
+            <span>100% PHYSICAL HARDWARE • COMING SOON — JOIN THE WAITLIST</span>
           </div>
         </div>
       </div>
