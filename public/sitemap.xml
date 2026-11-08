@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://mystix.in/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://mystix.in/boxes</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mystix.in/boxes/tech-mystery-box</loc><changefreq>daily</changefreq><priority>0.95</priority></url>
+  <url><loc>https://mystix.in/how-it-works</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://mystix.in/products</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mystix.in/unboxings</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mystix.in/guarantee</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mystix.in/rules</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://mystix.in/faq</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mystix.in/track-order</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mystix.in/product-authenticity</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://mystix.in/shipping-policy</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mystix.in/returns-refunds</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://mystix.in/terms</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mystix.in/privacy</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mystix.in/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mystix.in/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mystix.in/grievance</loc><changefreq>monthly</changefreq><priority>0.65</priority></url>
+</urlset>

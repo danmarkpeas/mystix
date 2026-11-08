@@ -1,0 +1,2982 @@
+{
+  "projectPages": {
+    "heat-lightning": {
+      "route": "/projects/heat-lightning",
+      "title": "Heat Lightning - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/images/MTzyQALK3SNyXrt0TlUOVL3sCc.jpg",
+          "w": 1200,
+          "h": 870,
+          "x": 120,
+          "y": 461,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/DnsU8jA4WRyevGj1g3HLKxN6I6U.jpg",
+          "w": 1200,
+          "h": 758,
+          "x": 120,
+          "y": 1841,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/vDPUrMEgSS29jIe5dac7Q2RRB3A.jpg",
+          "w": 1200,
+          "h": 771,
+          "x": 120,
+          "y": 3016,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/blog-images/6lFzpUPJ2cPz2ba3EGHWArC8cdU.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 597,
+          "y": 4063,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/project-images/MRcokAjes9Fj7fjVcz5nXFirQ.jpg",
+          "w": 1200,
+          "h": 885,
+          "x": 120,
+          "y": 4203,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/images/BJVofHYnABVbV4V49xHOAhJBGE.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 120,
+          "y": 5342,
+          "framerName": "Default"
+        },
+        {
+          "localPath": "/assets/images/Cl24M59U7xyg8r6I0chhT4KQ3M.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 740,
+          "y": 5342,
+          "framerName": "Default"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "h1",
+          "text": "Heat Lightning",
+          "framerName": "Title",
+          "y": 240
+        },
+        {
+          "tag": "p",
+          "text": "This project is driven by a refined design approach that balances clarity and intention with contemporary visuals and overall cohesive brand harmony.",
+          "framerName": "Headline",
+          "y": 322
+        },
+        {
+          "tag": "p",
+          "text": "CLIENT:",
+          "framerName": "Client",
+          "y": 1411
+        },
+        {
+          "tag": "h4",
+          "text": "Heat Lightning",
+          "framerName": "Client",
+          "y": 1437
+        },
+        {
+          "tag": "p",
+          "text": "CATEGORY:",
+          "framerName": "Category",
+          "y": 1493
+        },
+        {
+          "tag": "h4",
+          "text": "Webflow, UX Design",
+          "framerName": "Category",
+          "y": 1519
+        },
+        {
+          "tag": "p",
+          "text": "MY ROLE:",
+          "framerName": "Role",
+          "y": 1575
+        },
+        {
+          "tag": "h4",
+          "text": "Web Development",
+          "framerName": "Role",
+          "y": 1601
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1683
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1703
+        },
+        {
+          "tag": "h2",
+          "text": "I am an expert in creating unique and immersive micro environments that give your space a special touch.",
+          "framerName": "Content",
+          "y": 1401
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas. Velit amet adipiscing porttitor nunc, neque tristique.",
+          "framerName": "Content",
+          "y": 1555
+        },
+        {
+          "tag": "p",
+          "text": "Tristique luctus amet commodo lobortis ut tellus mauris, purus dictumst. Tincidunt diam aenean commodo odio cras augue a donec eget. Posuere interdum neque morbi nec ut enim ipsum lacus, aliquam.",
+          "framerName": "Content",
+          "y": 1687
+        },
+        {
+          "tag": "h2",
+          "text": "What we do in this project.",
+          "framerName": "Description",
+          "y": 2669
+        },
+        {
+          "tag": "p",
+          "text": "We take great pride in our expertise, dedicating ourselves to expertly crafting immersive micro environments.",
+          "framerName": "Headline 2",
+          "y": 2669
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas in eu. Velit amet adipiscing porttitor nunc, neque tristique. Ornare amet, gravida tellus nisl.",
+          "framerName": "Text Wrapper",
+          "y": 2758
+        },
+        {
+          "tag": "p",
+          "text": "Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Donec sed odio dui. Nullam id dolor id nibh ultricies vehicula ut id elit. Nulla vitae elit libero pharetra augue.",
+          "framerName": "Text Wrapper",
+          "y": 2890
+        },
+        {
+          "tag": "p",
+          "text": "“I’ve worked with many designers before, but this experience was on another level. The attention to detail and thoughtful approach made the process smooth and enjoyable.”",
+          "framerName": "Testimonial",
+          "y": 3912
+        },
+        {
+          "tag": "h4",
+          "text": "Natalie Brooks",
+          "framerName": "Text Wrapper",
+          "y": 4069
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Manager",
+          "framerName": "Text Wrapper",
+          "y": 4100
+        },
+        {
+          "tag": "h2",
+          "text": "Related Projects",
+          "framerName": "Heading Wrapper",
+          "y": 5253
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 5264
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 5284
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 6188
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 6417
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6556
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6576
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 6593
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 6804
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 6807
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    },
+    "koolbloom": {
+      "route": "/projects/koolbloom",
+      "title": "Koolbloom - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/images/QQdbYfiupzJuMIWJWPk7Tcq3uSc.jpg",
+          "w": 1200,
+          "h": 870,
+          "x": 120,
+          "y": 461,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/01GGmn4j2reVSs5HmbnIK8SAZIs.jpg",
+          "w": 1200,
+          "h": 906,
+          "x": 120,
+          "y": 1841,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/4AOn7NHowN706gNOuueMo7TXSs.jpg",
+          "w": 1200,
+          "h": 725,
+          "x": 120,
+          "y": 3164,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/blog-images/6lFzpUPJ2cPz2ba3EGHWArC8cdU.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 597,
+          "y": 4165,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/project-images/xH1jnZbmqGHV6qSwVZbCTcRE7o.jpg",
+          "w": 1200,
+          "h": 1040,
+          "x": 120,
+          "y": 4305,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/images/BJVofHYnABVbV4V49xHOAhJBGE.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 120,
+          "y": 5599,
+          "framerName": "Default"
+        },
+        {
+          "localPath": "/assets/images/Cl24M59U7xyg8r6I0chhT4KQ3M.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 740,
+          "y": 5599,
+          "framerName": "Default"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "h1",
+          "text": "Koolbloom",
+          "framerName": "Title",
+          "y": 240
+        },
+        {
+          "tag": "p",
+          "text": "Driven by intention and refinement, the design balances clarity with contemporary visuals to create a harmonious and confident brand presence.",
+          "framerName": "Headline",
+          "y": 322
+        },
+        {
+          "tag": "p",
+          "text": "CLIENT:",
+          "framerName": "Client",
+          "y": 1411
+        },
+        {
+          "tag": "h4",
+          "text": "Koolbloom",
+          "framerName": "Client",
+          "y": 1437
+        },
+        {
+          "tag": "p",
+          "text": "CATEGORY:",
+          "framerName": "Category",
+          "y": 1493
+        },
+        {
+          "tag": "h4",
+          "text": "Framer, Illustration",
+          "framerName": "Category",
+          "y": 1519
+        },
+        {
+          "tag": "p",
+          "text": "MY ROLE:",
+          "framerName": "Role",
+          "y": 1575
+        },
+        {
+          "tag": "h4",
+          "text": "Brand Design",
+          "framerName": "Role",
+          "y": 1601
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1683
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1703
+        },
+        {
+          "tag": "h2",
+          "text": "I am an expert in creating unique and immersive micro environments that give your space a special touch.",
+          "framerName": "Content",
+          "y": 1401
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas. Velit amet adipiscing porttitor nunc, neque tristique.",
+          "framerName": "Content",
+          "y": 1555
+        },
+        {
+          "tag": "p",
+          "text": "Tristique luctus amet commodo lobortis ut tellus mauris, purus dictumst. Tincidunt diam aenean commodo odio cras augue a donec eget. Posuere interdum neque morbi nec ut enim ipsum lacus, aliquam.",
+          "framerName": "Content",
+          "y": 1687
+        },
+        {
+          "tag": "h2",
+          "text": "What we do in this project.",
+          "framerName": "Description",
+          "y": 2817
+        },
+        {
+          "tag": "p",
+          "text": "We take great pride in our expertise, dedicating ourselves to expertly crafting immersive micro environments.",
+          "framerName": "Headline 2",
+          "y": 2817
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas in eu. Velit amet adipiscing porttitor nunc, neque tristique. Ornare amet, gravida tellus nisl.",
+          "framerName": "Text Wrapper",
+          "y": 2906
+        },
+        {
+          "tag": "p",
+          "text": "Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Donec sed odio dui. Nullam id dolor id nibh ultricies vehicula ut id elit. Nulla vitae elit libero pharetra augue.",
+          "framerName": "Text Wrapper",
+          "y": 3038
+        },
+        {
+          "tag": "p",
+          "text": "“I’ve worked with many designers before, but this experience was on another level. The attention to detail and thoughtful approach made the process smooth and enjoyable.”",
+          "framerName": "Testimonial",
+          "y": 4014
+        },
+        {
+          "tag": "h4",
+          "text": "Natalie Brooks",
+          "framerName": "Text Wrapper",
+          "y": 4171
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Manager",
+          "framerName": "Text Wrapper",
+          "y": 4202
+        },
+        {
+          "tag": "h2",
+          "text": "Related Projects",
+          "framerName": "Heading Wrapper",
+          "y": 5510
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 5521
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 5541
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 6445
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 6674
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6813
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6833
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 6850
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 7061
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 7064
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    },
+    "mindflower": {
+      "route": "/projects/mindflower",
+      "title": "Mindflower - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/images/RT6sfLb0Pq6tqWKqNRR4VCqb4.jpg",
+          "w": 1200,
+          "h": 870,
+          "x": 120,
+          "y": 461,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/qtDbv9PaySVPx25PPjKIBAds7xM.jpg",
+          "w": 1200,
+          "h": 563,
+          "x": 120,
+          "y": 1841,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/cRB0F3ahqbKpW84MKsUmGlNJiKU.jpg",
+          "w": 1200,
+          "h": 675,
+          "x": 120,
+          "y": 2821,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/blog-images/6lFzpUPJ2cPz2ba3EGHWArC8cdU.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 597,
+          "y": 3772,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/project-images/xcR31rBIoMtubVqwbClsUUkcpE0.jpg",
+          "w": 1200,
+          "h": 703,
+          "x": 120,
+          "y": 3912,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/images/BJVofHYnABVbV4V49xHOAhJBGE.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 120,
+          "y": 4869,
+          "framerName": "Default"
+        },
+        {
+          "localPath": "/assets/images/Cl24M59U7xyg8r6I0chhT4KQ3M.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 740,
+          "y": 4869,
+          "framerName": "Default"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "h1",
+          "text": "Mindflower",
+          "framerName": "Title",
+          "y": 240
+        },
+        {
+          "tag": "p",
+          "text": "At its core, the project develops a strong visual language that blends clarity and purpose with contemporary design and brand coherence.",
+          "framerName": "Headline",
+          "y": 322
+        },
+        {
+          "tag": "p",
+          "text": "CLIENT:",
+          "framerName": "Client",
+          "y": 1411
+        },
+        {
+          "tag": "h4",
+          "text": "Mindflower",
+          "framerName": "Client",
+          "y": 1437
+        },
+        {
+          "tag": "p",
+          "text": "CATEGORY:",
+          "framerName": "Category",
+          "y": 1493
+        },
+        {
+          "tag": "h4",
+          "text": "Identity, HTML/CSS",
+          "framerName": "Category",
+          "y": 1519
+        },
+        {
+          "tag": "p",
+          "text": "MY ROLE:",
+          "framerName": "Role",
+          "y": 1575
+        },
+        {
+          "tag": "h4",
+          "text": "Creative Direction",
+          "framerName": "Role",
+          "y": 1601
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1683
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1703
+        },
+        {
+          "tag": "h2",
+          "text": "I am an expert in creating unique and immersive micro environments that give your space a special touch.",
+          "framerName": "Content",
+          "y": 1401
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas. Velit amet adipiscing porttitor nunc, neque tristique.",
+          "framerName": "Content",
+          "y": 1555
+        },
+        {
+          "tag": "p",
+          "text": "Tristique luctus amet commodo lobortis ut tellus mauris, purus dictumst. Tincidunt diam aenean commodo odio cras augue a donec eget. Posuere interdum neque morbi nec ut enim ipsum lacus, aliquam.",
+          "framerName": "Content",
+          "y": 1687
+        },
+        {
+          "tag": "h2",
+          "text": "What we do in this project.",
+          "framerName": "Description",
+          "y": 2474
+        },
+        {
+          "tag": "p",
+          "text": "We take great pride in our expertise, dedicating ourselves to expertly crafting immersive micro environments.",
+          "framerName": "Headline 2",
+          "y": 2474
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas in eu. Velit amet adipiscing porttitor nunc, neque tristique. Ornare amet, gravida tellus nisl.",
+          "framerName": "Text Wrapper",
+          "y": 2563
+        },
+        {
+          "tag": "p",
+          "text": "Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Donec sed odio dui. Nullam id dolor id nibh ultricies vehicula ut id elit. Nulla vitae elit libero pharetra augue.",
+          "framerName": "Text Wrapper",
+          "y": 2695
+        },
+        {
+          "tag": "p",
+          "text": "“I’ve worked with many designers before, but this experience was on another level. The attention to detail and thoughtful approach made the process smooth and enjoyable.”",
+          "framerName": "Testimonial",
+          "y": 3621
+        },
+        {
+          "tag": "h4",
+          "text": "Natalie Brooks",
+          "framerName": "Text Wrapper",
+          "y": 3778
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Manager",
+          "framerName": "Text Wrapper",
+          "y": 3809
+        },
+        {
+          "tag": "h2",
+          "text": "Related Projects",
+          "framerName": "Heading Wrapper",
+          "y": 4780
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 4791
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 4811
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 5715
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 5944
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6083
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6103
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 6120
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 6331
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 6334
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    },
+    "phantom-limb": {
+      "route": "/projects/phantom-limb",
+      "title": "Phantom Limb - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/images/y1VlG6Wre1TcKILhLn3arl5JOk.jpg",
+          "w": 1200,
+          "h": 870,
+          "x": 120,
+          "y": 461,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/H10O2hwbXvcpfaumV55VeKHqoQ.jpg",
+          "w": 1200,
+          "h": 666,
+          "x": 120,
+          "y": 1841,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/Q7ES6pDltCq8Qf8MUFKvgJI9X94.jpg",
+          "w": 1200,
+          "h": 539,
+          "x": 120,
+          "y": 2924,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/blog-images/6lFzpUPJ2cPz2ba3EGHWArC8cdU.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 597,
+          "y": 3739,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/project-images/ZHymJ4LyRlGwUqRRb81w1r1aOM.jpg",
+          "w": 1200,
+          "h": 909,
+          "x": 120,
+          "y": 3879,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/images/BJVofHYnABVbV4V49xHOAhJBGE.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 120,
+          "y": 5042,
+          "framerName": "Default"
+        },
+        {
+          "localPath": "/assets/images/Cl24M59U7xyg8r6I0chhT4KQ3M.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 740,
+          "y": 5042,
+          "framerName": "Default"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "h1",
+          "text": "Phantom Limb",
+          "framerName": "Title",
+          "y": 240
+        },
+        {
+          "tag": "p",
+          "text": "By combining clarity with contemporary design thinking, the project delivers a considered visual identity with strong and consistent brand alignment.",
+          "framerName": "Headline",
+          "y": 322
+        },
+        {
+          "tag": "p",
+          "text": "CLIENT:",
+          "framerName": "Client",
+          "y": 1411
+        },
+        {
+          "tag": "h4",
+          "text": "Phantom Limb",
+          "framerName": "Client",
+          "y": 1437
+        },
+        {
+          "tag": "p",
+          "text": "CATEGORY:",
+          "framerName": "Category",
+          "y": 1493
+        },
+        {
+          "tag": "h4",
+          "text": "Logo Design, Wordpress",
+          "framerName": "Category",
+          "y": 1519
+        },
+        {
+          "tag": "p",
+          "text": "MY ROLE:",
+          "framerName": "Role",
+          "y": 1575
+        },
+        {
+          "tag": "h4",
+          "text": "Consulting",
+          "framerName": "Role",
+          "y": 1601
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1683
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1703
+        },
+        {
+          "tag": "h2",
+          "text": "I am an expert in creating unique and immersive micro environments that give your space a special touch.",
+          "framerName": "Content",
+          "y": 1401
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas. Velit amet adipiscing porttitor nunc, neque tristique.",
+          "framerName": "Content",
+          "y": 1555
+        },
+        {
+          "tag": "p",
+          "text": "Tristique luctus amet commodo lobortis ut tellus mauris, purus dictumst. Tincidunt diam aenean commodo odio cras augue a donec eget. Posuere interdum neque morbi nec ut enim ipsum lacus, aliquam.",
+          "framerName": "Content",
+          "y": 1687
+        },
+        {
+          "tag": "h2",
+          "text": "What we do in this project.",
+          "framerName": "Description",
+          "y": 2577
+        },
+        {
+          "tag": "p",
+          "text": "We take great pride in our expertise, dedicating ourselves to expertly crafting immersive micro environments.",
+          "framerName": "Headline 2",
+          "y": 2577
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas in eu. Velit amet adipiscing porttitor nunc, neque tristique. Ornare amet, gravida tellus nisl.",
+          "framerName": "Text Wrapper",
+          "y": 2666
+        },
+        {
+          "tag": "p",
+          "text": "Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Donec sed odio dui. Nullam id dolor id nibh ultricies vehicula ut id elit. Nulla vitae elit libero pharetra augue.",
+          "framerName": "Text Wrapper",
+          "y": 2798
+        },
+        {
+          "tag": "p",
+          "text": "“I’ve worked with many designers before, but this experience was on another level. The attention to detail and thoughtful approach made the process smooth and enjoyable.”",
+          "framerName": "Testimonial",
+          "y": 3588
+        },
+        {
+          "tag": "h4",
+          "text": "Natalie Brooks",
+          "framerName": "Text Wrapper",
+          "y": 3745
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Manager",
+          "framerName": "Text Wrapper",
+          "y": 3776
+        },
+        {
+          "tag": "h2",
+          "text": "Related Projects",
+          "framerName": "Heading Wrapper",
+          "y": 4953
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 4964
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 4984
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 5888
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 6117
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6256
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6276
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 6293
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 6504
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 6507
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    },
+    "the-big-shake": {
+      "route": "/projects/the-big-shake",
+      "title": "The Big Shake - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/images/BJVofHYnABVbV4V49xHOAhJBGE.jpg",
+          "w": 1200,
+          "h": 870,
+          "x": 120,
+          "y": 461,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/ZSUXqFuB4q2pAxQFbZjqkXtHM.jpg",
+          "w": 1200,
+          "h": 777,
+          "x": 120,
+          "y": 1841,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/LqJmjkxWdhzAAsuCQq8dAZZd4.jpg",
+          "w": 1200,
+          "h": 1019,
+          "x": 120,
+          "y": 3035,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/blog-images/6lFzpUPJ2cPz2ba3EGHWArC8cdU.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 597,
+          "y": 4330,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/project-images/K3I9c8wuSXWimJaHl368UfNSg.jpg",
+          "w": 1200,
+          "h": 832,
+          "x": 120,
+          "y": 4470,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/images/Cl24M59U7xyg8r6I0chhT4KQ3M.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 120,
+          "y": 5556,
+          "framerName": "Default"
+        },
+        {
+          "localPath": "/assets/images/y1VlG6Wre1TcKILhLn3arl5JOk.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 740,
+          "y": 5556,
+          "framerName": "Default"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "h1",
+          "text": "The Big Shake",
+          "framerName": "Title",
+          "y": 240
+        },
+        {
+          "tag": "p",
+          "text": "Built around clarity and consistency, this work defines a refined visual identity shaped by modern aesthetics and cohesive brand expression throughout.",
+          "framerName": "Headline",
+          "y": 322
+        },
+        {
+          "tag": "p",
+          "text": "CLIENT:",
+          "framerName": "Client",
+          "y": 1411
+        },
+        {
+          "tag": "h4",
+          "text": "The Big Shake",
+          "framerName": "Client",
+          "y": 1437
+        },
+        {
+          "tag": "p",
+          "text": "CATEGORY:",
+          "framerName": "Category",
+          "y": 1493
+        },
+        {
+          "tag": "h4",
+          "text": "Brand Design, Framer",
+          "framerName": "Category",
+          "y": 1519
+        },
+        {
+          "tag": "p",
+          "text": "MY ROLE:",
+          "framerName": "Role",
+          "y": 1575
+        },
+        {
+          "tag": "h4",
+          "text": "Content Strategy",
+          "framerName": "Role",
+          "y": 1601
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1683
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1703
+        },
+        {
+          "tag": "h2",
+          "text": "I am an expert in creating unique and immersive micro environments that give your space a special touch.",
+          "framerName": "Content",
+          "y": 1401
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas. Velit amet adipiscing porttitor nunc, neque tristique.",
+          "framerName": "Content",
+          "y": 1555
+        },
+        {
+          "tag": "p",
+          "text": "Tristique luctus amet commodo lobortis ut tellus mauris, purus dictumst. Tincidunt diam aenean commodo odio cras augue a donec eget. Posuere interdum neque morbi nec ut enim ipsum lacus, aliquam.",
+          "framerName": "Content",
+          "y": 1687
+        },
+        {
+          "tag": "h2",
+          "text": "What we do in this project.",
+          "framerName": "Description",
+          "y": 2688
+        },
+        {
+          "tag": "p",
+          "text": "We take great pride in our expertise, dedicating ourselves to expertly crafting immersive micro environments.",
+          "framerName": "Headline 2",
+          "y": 2688
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas in eu. Velit amet adipiscing porttitor nunc, neque tristique. Ornare amet, gravida tellus nisl.",
+          "framerName": "Text Wrapper",
+          "y": 2777
+        },
+        {
+          "tag": "p",
+          "text": "Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Donec sed odio dui. Nullam id dolor id nibh ultricies vehicula ut id elit. Nulla vitae elit libero pharetra augue.",
+          "framerName": "Text Wrapper",
+          "y": 2909
+        },
+        {
+          "tag": "p",
+          "text": "“I’ve worked with many designers before, but this experience was on another level. The attention to detail and thoughtful approach made the process smooth and enjoyable.”",
+          "framerName": "Testimonial",
+          "y": 4179
+        },
+        {
+          "tag": "h4",
+          "text": "Natalie Brooks",
+          "framerName": "Text Wrapper",
+          "y": 4336
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Manager",
+          "framerName": "Text Wrapper",
+          "y": 4367
+        },
+        {
+          "tag": "h2",
+          "text": "Related Projects",
+          "framerName": "Heading Wrapper",
+          "y": 5467
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 5478
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 5498
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 6402
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 6631
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6770
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6790
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 6807
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 7018
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 7021
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    },
+    "transparent-things": {
+      "route": "/projects/transparent-things",
+      "title": "Transparent Things - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/images/Cl24M59U7xyg8r6I0chhT4KQ3M.jpg",
+          "w": 1200,
+          "h": 870,
+          "x": 120,
+          "y": 461,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/jXV7OS1aTHoY53AfGWkP39AE.jpg",
+          "w": 1200,
+          "h": 672,
+          "x": 120,
+          "y": 1841,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/project-images/PWk99T8LfsFsLXDW7CpvypKkBdw.jpg",
+          "w": 1200,
+          "h": 653,
+          "x": 120,
+          "y": 2930,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/blog-images/6lFzpUPJ2cPz2ba3EGHWArC8cdU.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 597,
+          "y": 3859,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/project-images/9sqM9b6wo2BUeXBaQaXTkpKjEcE.jpg",
+          "w": 1200,
+          "h": 845,
+          "x": 120,
+          "y": 3999,
+          "framerName": "Main Wrapper"
+        },
+        {
+          "localPath": "/assets/images/BJVofHYnABVbV4V49xHOAhJBGE.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 120,
+          "y": 5098,
+          "framerName": "Default"
+        },
+        {
+          "localPath": "/assets/images/y1VlG6Wre1TcKILhLn3arl5JOk.jpg",
+          "w": 580,
+          "h": 420,
+          "x": 740,
+          "y": 5098,
+          "framerName": "Default"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "h1",
+          "text": "Transparent Things",
+          "framerName": "Title",
+          "y": 240
+        },
+        {
+          "tag": "p",
+          "text": "With an emphasis on precision and structure, this work brings clarity and modern aesthetics together within a consistent visual system framework.",
+          "framerName": "Headline",
+          "y": 322
+        },
+        {
+          "tag": "p",
+          "text": "CLIENT:",
+          "framerName": "Client",
+          "y": 1411
+        },
+        {
+          "tag": "h4",
+          "text": "Transparent Things",
+          "framerName": "Client",
+          "y": 1437
+        },
+        {
+          "tag": "p",
+          "text": "CATEGORY:",
+          "framerName": "Category",
+          "y": 1493
+        },
+        {
+          "tag": "h4",
+          "text": "Web Design, Typography",
+          "framerName": "Category",
+          "y": 1519
+        },
+        {
+          "tag": "p",
+          "text": "MY ROLE:",
+          "framerName": "Role",
+          "y": 1575
+        },
+        {
+          "tag": "h4",
+          "text": "UX & UI Design",
+          "framerName": "Role",
+          "y": 1601
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1683
+        },
+        {
+          "tag": "p",
+          "text": "Live Preview",
+          "framerName": "Text",
+          "y": 1703
+        },
+        {
+          "tag": "h2",
+          "text": "I am an expert in creating unique and immersive micro environments that give your space a special touch.",
+          "framerName": "Content",
+          "y": 1401
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas. Velit amet adipiscing porttitor nunc, neque tristique.",
+          "framerName": "Content",
+          "y": 1555
+        },
+        {
+          "tag": "p",
+          "text": "Tristique luctus amet commodo lobortis ut tellus mauris, purus dictumst. Tincidunt diam aenean commodo odio cras augue a donec eget. Posuere interdum neque morbi nec ut enim ipsum lacus, aliquam.",
+          "framerName": "Content",
+          "y": 1687
+        },
+        {
+          "tag": "h2",
+          "text": "What we do in this project.",
+          "framerName": "Description",
+          "y": 2583
+        },
+        {
+          "tag": "p",
+          "text": "We take great pride in our expertise, dedicating ourselves to expertly crafting immersive micro environments.",
+          "framerName": "Headline 2",
+          "y": 2583
+        },
+        {
+          "tag": "p",
+          "text": "Ultrices lobortis varius elit dolor turpis venenatis. In etiam lacus tellus eget. Massa vitae pellentesque proin non malesuada. Non gravida id eu mi sed tristique felis lobortis rutrum. Eu sed leo non porttitor lacus. Ut vel et auctor eu lacus, egestas in eu. Velit amet adipiscing porttitor nunc, neque tristique. Ornare amet, gravida tellus nisl.",
+          "framerName": "Text Wrapper",
+          "y": 2672
+        },
+        {
+          "tag": "p",
+          "text": "Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Donec sed odio dui. Nullam id dolor id nibh ultricies vehicula ut id elit. Nulla vitae elit libero pharetra augue.",
+          "framerName": "Text Wrapper",
+          "y": 2804
+        },
+        {
+          "tag": "p",
+          "text": "“I’ve worked with many designers before, but this experience was on another level. The attention to detail and thoughtful approach made the process smooth and enjoyable.”",
+          "framerName": "Testimonial",
+          "y": 3708
+        },
+        {
+          "tag": "h4",
+          "text": "Natalie Brooks",
+          "framerName": "Text Wrapper",
+          "y": 3865
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Manager",
+          "framerName": "Text Wrapper",
+          "y": 3896
+        },
+        {
+          "tag": "h2",
+          "text": "Related Projects",
+          "framerName": "Heading Wrapper",
+          "y": 5009
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 5020
+        },
+        {
+          "tag": "p",
+          "text": "See All Projects",
+          "framerName": "Text",
+          "y": 5040
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 5944
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 6173
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6312
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 6332
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 6349
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 6560
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 6563
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    }
+  },
+  "blogPages": {
+    "design-choices-that-age-well-and-the-ones-you-will-regret-later": {
+      "route": "/blog/design-choices-that-age-well-and-the-ones-you-will-regret-later",
+      "title": "Design choices that age well and the ones you will regret later. - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/blog-images/zB1aB1bieaeEXckzzeQWLpNI32k.jpg",
+          "w": 1200,
+          "h": 795,
+          "x": 120,
+          "y": 579,
+          "framerName": "Main Image"
+        },
+        {
+          "localPath": "/assets/blog-images/bPtUy846xzVn6cWVQ9wOshvzSUY.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 597,
+          "y": 2114,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/blog-images/miqwlzw07l1gsq5LXcAAZXI8YGA.jpg",
+          "w": 850,
+          "h": 563,
+          "x": 295,
+          "y": 2583,
+          "framerName": "Post Body"
+        },
+        {
+          "localPath": "/assets/blog-images/MlkkpFmfbZAvC9YEs18HVVquCIY.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 200,
+          "y": 3804,
+          "framerName": "Post Image"
+        },
+        {
+          "localPath": "/assets/blog-images/0hVDH3K70mVNF1mg99Vs99nqAbk.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 740,
+          "y": 3804,
+          "framerName": "Post Image"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "p",
+          "text": "DESIGN",
+          "framerName": "Meta",
+          "y": 245
+        },
+        {
+          "tag": "h1",
+          "text": "Design choices that age well and the ones you will regret later.",
+          "framerName": "Title",
+          "y": 291
+        },
+        {
+          "tag": "p",
+          "text": "Useful takeaways for product and web design work. From layout rhythm to final finishing touches.",
+          "framerName": "Post Headline",
+          "y": 439
+        },
+        {
+          "tag": "h2",
+          "text": "How thoughtful design transforms complex ideas into meaningful, user-focused experiences.",
+          "framerName": "Post Body",
+          "y": 1444
+        },
+        {
+          "tag": "p",
+          "text": "Purposeful design begins long before any visuals are created; it starts with understanding the needs, motivations, and frustrations of the people who will interact with the final product. By breaking down complex information into clear, digestible components, designers can guide users through experiences that feel intuitive and supportive. This approach ensures that every element—layout, color, spacing, and hierarchy—works together to deliver clarity and emotional connection rather than noise or confusion.",
+          "framerName": "Post Body",
+          "y": 1553
+        },
+        {
+          "tag": "p",
+          "text": "When ideas are shaped through research-driven insights and consistent refinement, they evolve into experiences that not only look polished but also function seamlessly in real-world scenarios. A thoughtful design process encourages collaboration, invites iteration, and ultimately produces solutions that resonate with audiences on a deeper level. This alignment between human needs and visual strategy is what allows modern brands to build trust, and stand out in increasingly crowded digital landscapes.",
+          "framerName": "Post Body",
+          "y": 1713
+        },
+        {
+          "tag": "p",
+          "text": "\"I've been using this product for a month now, and I can honestly say it's changed my life. The results are incredible, and I couldn't be happier. Highly recommend!\"",
+          "framerName": "Testimonial",
+          "y": 1962
+        },
+        {
+          "tag": "h4",
+          "text": "Natalie Brooks",
+          "framerName": "Text Wrapper",
+          "y": 2119
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Manager",
+          "framerName": "Text Wrapper",
+          "y": 2150
+        },
+        {
+          "tag": "p",
+          "text": "Every project begins with a set of constraints—technical limitations, brand guidelines, business goals, or user expectations—and it’s within these boundaries that creativity truly flourishes. Designers examine problems from multiple angles, searching for patterns that reveal underlying opportunities. Through user research, prototyping, and testing, raw ideas start gaining structure and clarity. This process ensures that design decisions are not arbitrary but carefully crafted responses to actual needs.",
+          "framerName": "Post Body",
+          "y": 2234
+        },
+        {
+          "tag": "p",
+          "text": "Once insights are synthesized, they become the foundation for building systems that communicate with precision and purpose. Effective design does more than simply attract attention; it guides behavior, enhances usability, and strengthens the relationship between brand and audience. By approaching each challenge with curiosity and intention, designers create solutions that not only meet immediate project goals but also offer long-term value, scalability, and emotional resonance.",
+          "framerName": "Post Body",
+          "y": 2393
+        },
+        {
+          "tag": "h2",
+          "text": "Revolutionise your checkout with new features.",
+          "framerName": "Post Body",
+          "y": 3186
+        },
+        {
+          "tag": "p",
+          "text": "A cohesive visual system is essential for brands that aim to communicate with authenticity and confidence across multiple platforms. When typography, color, spacing, and tone follow a unified logic, they give users a sense of familiarity and reliability. This consistency reduces cognitive load, allowing customers to focus on the message rather than deciphering the interface. Such systems also streamline creative workflows, ensuring that new assets feel aligned with the brand’s identity.",
+          "framerName": "Post Body",
+          "y": 3251
+        },
+        {
+          "tag": "p",
+          "text": "Over time, these frameworks become living structures that adapt and expand as the brand evolves. By grounding design decisions in strategy and user understanding, companies build foundations strong enough to support future campaigns, new products, and changing market demands. A well-developed system ultimately becomes more than a set of guidelines—it becomes a storytelling tool that strengthens recognition, elevates trust, and fuels long-term engagement.",
+          "framerName": "Post Body",
+          "y": 3410
+        },
+        {
+          "tag": "h2",
+          "text": "Other Posts",
+          "framerName": "Heading Wrapper",
+          "y": 3714
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3726
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3746
+        },
+        {
+          "tag": "h3",
+          "text": "Small design decisions that quietly change the entire experience.",
+          "framerName": "Text Wrapper",
+          "y": 4170
+        },
+        {
+          "tag": "p",
+          "text": "A curated mix of patterns I return to often. Use them to improve clarity, consistency, and flow.",
+          "framerName": "Text Wrapper",
+          "y": 4247
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "p",
+          "text": "ILLUSTRATION",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "h3",
+          "text": "Difference between what looks good and what actually works.",
+          "framerName": "Text Wrapper",
+          "y": 4170
+        },
+        {
+          "tag": "p",
+          "text": "Quick inspiration with real-world context behind it. Practical examples you can apply right away.",
+          "framerName": "Text Wrapper",
+          "y": 4247
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "p",
+          "text": "FRAMER",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 4842
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 5071
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5210
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5230
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 5247
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 5458
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 5461
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    },
+    "design-systems-aren’t-about-rules-they’re-about-reducing-noise": {
+      "route": "/blog/design-systems-aren’t-about-rules-they’re-about-reducing-noise",
+      "title": "Design systems aren’t about rules they’re about reducing noise. - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/blog-images/gQOkLPEGU4ra1NVEp4VzzkW2zGQ.jpg",
+          "w": 1200,
+          "h": 795,
+          "x": 120,
+          "y": 579,
+          "framerName": "Main Image"
+        },
+        {
+          "localPath": "/assets/blog-images/6lFzpUPJ2cPz2ba3EGHWArC8cdU.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 597,
+          "y": 2114,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/blog-images/miqwlzw07l1gsq5LXcAAZXI8YGA.jpg",
+          "w": 850,
+          "h": 563,
+          "x": 295,
+          "y": 2583,
+          "framerName": "Post Body"
+        },
+        {
+          "localPath": "/assets/blog-images/zB1aB1bieaeEXckzzeQWLpNI32k.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 200,
+          "y": 3804,
+          "framerName": "Post Image"
+        },
+        {
+          "localPath": "/assets/blog-images/MlkkpFmfbZAvC9YEs18HVVquCIY.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 740,
+          "y": 3804,
+          "framerName": "Post Image"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "p",
+          "text": "FREEBIES",
+          "framerName": "Meta",
+          "y": 245
+        },
+        {
+          "tag": "h1",
+          "text": "Design systems aren’t about rules they’re about reducing noise.",
+          "framerName": "Title",
+          "y": 291
+        },
+        {
+          "tag": "p",
+          "text": "Design notes that focus on what actually works. Simple tweaks that make layouts feel intentional.",
+          "framerName": "Post Headline",
+          "y": 439
+        },
+        {
+          "tag": "h2",
+          "text": "How thoughtful design transforms complex ideas into meaningful, user-focused experiences.",
+          "framerName": "Post Body",
+          "y": 1444
+        },
+        {
+          "tag": "p",
+          "text": "Purposeful design begins long before any visuals are created; it starts with understanding the needs, motivations, and frustrations of the people who will interact with the final product. By breaking down complex information into clear, digestible components, designers can guide users through experiences that feel intuitive and supportive. This approach ensures that every element—layout, color, spacing, and hierarchy—works together to deliver clarity and emotional connection rather than noise or confusion.",
+          "framerName": "Post Body",
+          "y": 1553
+        },
+        {
+          "tag": "p",
+          "text": "When ideas are shaped through research-driven insights and consistent refinement, they evolve into experiences that not only look polished but also function seamlessly in real-world scenarios. A thoughtful design process encourages collaboration, invites iteration, and ultimately produces solutions that resonate with audiences on a deeper level. This alignment between human needs and visual strategy is what allows modern brands to build trust, and stand out in increasingly crowded digital landscapes.",
+          "framerName": "Post Body",
+          "y": 1713
+        },
+        {
+          "tag": "p",
+          "text": "\"I've been using this product for a month now, and I can honestly say it's changed my life. The results are incredible, and I couldn't be happier. Highly recommend!\"",
+          "framerName": "Testimonial",
+          "y": 1962
+        },
+        {
+          "tag": "h4",
+          "text": "Natalie Brooks",
+          "framerName": "Text Wrapper",
+          "y": 2119
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Manager",
+          "framerName": "Text Wrapper",
+          "y": 2150
+        },
+        {
+          "tag": "p",
+          "text": "Every project begins with a set of constraints—technical limitations, brand guidelines, business goals, or user expectations—and it’s within these boundaries that creativity truly flourishes. Designers examine problems from multiple angles, searching for patterns that reveal underlying opportunities. Through user research, prototyping, and testing, raw ideas start gaining structure and clarity. This process ensures that design decisions are not arbitrary but carefully crafted responses to actual needs.",
+          "framerName": "Post Body",
+          "y": 2234
+        },
+        {
+          "tag": "p",
+          "text": "Once insights are synthesized, they become the foundation for building systems that communicate with precision and purpose. Effective design does more than simply attract attention; it guides behavior, enhances usability, and strengthens the relationship between brand and audience. By approaching each challenge with curiosity and intention, designers create solutions that not only meet immediate project goals but also offer long-term value, scalability, and emotional resonance.",
+          "framerName": "Post Body",
+          "y": 2393
+        },
+        {
+          "tag": "h2",
+          "text": "Revolutionise your checkout with new features.",
+          "framerName": "Post Body",
+          "y": 3186
+        },
+        {
+          "tag": "p",
+          "text": "A cohesive visual system is essential for brands that aim to communicate with authenticity and confidence across multiple platforms. When typography, color, spacing, and tone follow a unified logic, they give users a sense of familiarity and reliability. This consistency reduces cognitive load, allowing customers to focus on the message rather than deciphering the interface. Such systems also streamline creative workflows, ensuring that new assets feel aligned with the brand’s identity.",
+          "framerName": "Post Body",
+          "y": 3251
+        },
+        {
+          "tag": "p",
+          "text": "Over time, these frameworks become living structures that adapt and expand as the brand evolves. By grounding design decisions in strategy and user understanding, companies build foundations strong enough to support future campaigns, new products, and changing market demands. A well-developed system ultimately becomes more than a set of guidelines—it becomes a storytelling tool that strengthens recognition, elevates trust, and fuels long-term engagement.",
+          "framerName": "Post Body",
+          "y": 3410
+        },
+        {
+          "tag": "h2",
+          "text": "Other Posts",
+          "framerName": "Heading Wrapper",
+          "y": 3714
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3726
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3746
+        },
+        {
+          "tag": "h3",
+          "text": "Design choices that age well and the ones you will regret later.",
+          "framerName": "Text Wrapper",
+          "y": 4170
+        },
+        {
+          "tag": "p",
+          "text": "Useful takeaways for product and web design work. From layout rhythm to final finishing touches.",
+          "framerName": "Text Wrapper",
+          "y": 4247
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "p",
+          "text": "DESIGN",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "h3",
+          "text": "Small design decisions that quietly change the entire experience.",
+          "framerName": "Text Wrapper",
+          "y": 4170
+        },
+        {
+          "tag": "p",
+          "text": "A curated mix of patterns I return to often. Use them to improve clarity, consistency, and flow.",
+          "framerName": "Text Wrapper",
+          "y": 4247
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "p",
+          "text": "ILLUSTRATION",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 4842
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 5071
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5210
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5230
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 5247
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 5458
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 5461
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    },
+    "difference-between-what-looks-good-and-what-actually-works": {
+      "route": "/blog/difference-between-what-looks-good-and-what-actually-works",
+      "title": "Difference between what looks good and what actually works. - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/blog-images/0hVDH3K70mVNF1mg99Vs99nqAbk.jpg",
+          "w": 1200,
+          "h": 795,
+          "x": 120,
+          "y": 579,
+          "framerName": "Main Image"
+        },
+        {
+          "localPath": "/assets/blog-images/4NuB6xBmGro3XzPNXPQMQUvNE.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 609,
+          "y": 2114,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/blog-images/miqwlzw07l1gsq5LXcAAZXI8YGA.jpg",
+          "w": 850,
+          "h": 563,
+          "x": 295,
+          "y": 2583,
+          "framerName": "Post Body"
+        },
+        {
+          "localPath": "/assets/blog-images/zB1aB1bieaeEXckzzeQWLpNI32k.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 200,
+          "y": 3804,
+          "framerName": "Post Image"
+        },
+        {
+          "localPath": "/assets/blog-images/MlkkpFmfbZAvC9YEs18HVVquCIY.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 740,
+          "y": 3804,
+          "framerName": "Post Image"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "p",
+          "text": "FRAMER",
+          "framerName": "Meta",
+          "y": 245
+        },
+        {
+          "tag": "h1",
+          "text": "Difference between what looks good and what actually works.",
+          "framerName": "Title",
+          "y": 291
+        },
+        {
+          "tag": "p",
+          "text": "Quick inspiration with real-world context behind it. Practical examples you can apply right away.",
+          "framerName": "Post Headline",
+          "y": 439
+        },
+        {
+          "tag": "h2",
+          "text": "How thoughtful design transforms complex ideas into meaningful, user-focused experiences.",
+          "framerName": "Post Body",
+          "y": 1444
+        },
+        {
+          "tag": "p",
+          "text": "Purposeful design begins long before any visuals are created; it starts with understanding the needs, motivations, and frustrations of the people who will interact with the final product. By breaking down complex information into clear, digestible components, designers can guide users through experiences that feel intuitive and supportive. This approach ensures that every element—layout, color, spacing, and hierarchy—works together to deliver clarity and emotional connection rather than noise or confusion.",
+          "framerName": "Post Body",
+          "y": 1553
+        },
+        {
+          "tag": "p",
+          "text": "When ideas are shaped through research-driven insights and consistent refinement, they evolve into experiences that not only look polished but also function seamlessly in real-world scenarios. A thoughtful design process encourages collaboration, invites iteration, and ultimately produces solutions that resonate with audiences on a deeper level. This alignment between human needs and visual strategy is what allows modern brands to build trust, and stand out in increasingly crowded digital landscapes.",
+          "framerName": "Post Body",
+          "y": 1713
+        },
+        {
+          "tag": "p",
+          "text": "“I wasn’t sure what to expect at first, but everything turned out better than expected. Communication was clear, timelines were respected, and the final result felt modern.”",
+          "framerName": "Testimonial",
+          "y": 1962
+        },
+        {
+          "tag": "h4",
+          "text": "Ethan Caldwell",
+          "framerName": "Text Wrapper",
+          "y": 2119
+        },
+        {
+          "tag": "p",
+          "text": "Product Director",
+          "framerName": "Text Wrapper",
+          "y": 2150
+        },
+        {
+          "tag": "p",
+          "text": "Every project begins with a set of constraints—technical limitations, brand guidelines, business goals, or user expectations—and it’s within these boundaries that creativity truly flourishes. Designers examine problems from multiple angles, searching for patterns that reveal underlying opportunities. Through user research, prototyping, and testing, raw ideas start gaining structure and clarity. This process ensures that design decisions are not arbitrary but carefully crafted responses to actual needs.",
+          "framerName": "Post Body",
+          "y": 2234
+        },
+        {
+          "tag": "p",
+          "text": "Once insights are synthesized, they become the foundation for building systems that communicate with precision and purpose. Effective design does more than simply attract attention; it guides behavior, enhances usability, and strengthens the relationship between brand and audience. By approaching each challenge with curiosity and intention, designers create solutions that not only meet immediate project goals but also offer long-term value, scalability, and emotional resonance.",
+          "framerName": "Post Body",
+          "y": 2393
+        },
+        {
+          "tag": "h2",
+          "text": "Revolutionise your checkout with new features.",
+          "framerName": "Post Body",
+          "y": 3186
+        },
+        {
+          "tag": "p",
+          "text": "A cohesive visual system is essential for brands that aim to communicate with authenticity and confidence across multiple platforms. When typography, color, spacing, and tone follow a unified logic, they give users a sense of familiarity and reliability. This consistency reduces cognitive load, allowing customers to focus on the message rather than deciphering the interface. Such systems also streamline creative workflows, ensuring that new assets feel aligned with the brand’s identity.",
+          "framerName": "Post Body",
+          "y": 3251
+        },
+        {
+          "tag": "p",
+          "text": "Over time, these frameworks become living structures that adapt and expand as the brand evolves. By grounding design decisions in strategy and user understanding, companies build foundations strong enough to support future campaigns, new products, and changing market demands. A well-developed system ultimately becomes more than a set of guidelines—it becomes a storytelling tool that strengthens recognition, elevates trust, and fuels long-term engagement.",
+          "framerName": "Post Body",
+          "y": 3410
+        },
+        {
+          "tag": "h2",
+          "text": "Other Posts",
+          "framerName": "Heading Wrapper",
+          "y": 3714
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3726
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3746
+        },
+        {
+          "tag": "h3",
+          "text": "Design choices that age well and the ones you will regret later.",
+          "framerName": "Text Wrapper",
+          "y": 4170
+        },
+        {
+          "tag": "p",
+          "text": "Useful takeaways for product and web design work. From layout rhythm to final finishing touches.",
+          "framerName": "Text Wrapper",
+          "y": 4247
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "p",
+          "text": "DESIGN",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "h3",
+          "text": "Small design decisions that quietly change the entire experience.",
+          "framerName": "Text Wrapper",
+          "y": 4170
+        },
+        {
+          "tag": "p",
+          "text": "A curated mix of patterns I return to often. Use them to improve clarity, consistency, and flow.",
+          "framerName": "Text Wrapper",
+          "y": 4247
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "p",
+          "text": "ILLUSTRATION",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 4842
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 5071
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5210
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5230
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 5247
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 5458
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 5461
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    },
+    "how-real-projects-reshape-your-thinking-more-than-tutorials": {
+      "route": "/blog/how-real-projects-reshape-your-thinking-more-than-tutorials",
+      "title": "How real projects reshape your thinking more than tutorials. - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/blog-images/6USPTiniS6KD0Ke9UJHkOE9KxY.jpg",
+          "w": 1200,
+          "h": 795,
+          "x": 120,
+          "y": 579,
+          "framerName": "Main Image"
+        },
+        {
+          "localPath": "/assets/blog-images/6lFzpUPJ2cPz2ba3EGHWArC8cdU.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 597,
+          "y": 2114,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/blog-images/miqwlzw07l1gsq5LXcAAZXI8YGA.jpg",
+          "w": 850,
+          "h": 563,
+          "x": 295,
+          "y": 2583,
+          "framerName": "Post Body"
+        },
+        {
+          "localPath": "/assets/blog-images/zB1aB1bieaeEXckzzeQWLpNI32k.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 200,
+          "y": 3804,
+          "framerName": "Post Image"
+        },
+        {
+          "localPath": "/assets/blog-images/MlkkpFmfbZAvC9YEs18HVVquCIY.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 740,
+          "y": 3804,
+          "framerName": "Post Image"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "p",
+          "text": "DESIGN",
+          "framerName": "Meta",
+          "y": 245
+        },
+        {
+          "tag": "h1",
+          "text": "How real projects reshape your thinking more than tutorials.",
+          "framerName": "Title",
+          "y": 291
+        },
+        {
+          "tag": "p",
+          "text": "Small frameworks that keep my process on track. Better decisions, cleaner UI, and stronger results.",
+          "framerName": "Post Headline",
+          "y": 439
+        },
+        {
+          "tag": "h2",
+          "text": "How thoughtful design transforms complex ideas into meaningful, user-focused experiences.",
+          "framerName": "Post Body",
+          "y": 1444
+        },
+        {
+          "tag": "p",
+          "text": "Purposeful design begins long before any visuals are created; it starts with understanding the needs, motivations, and frustrations of the people who will interact with the final product. By breaking down complex information into clear, digestible components, designers can guide users through experiences that feel intuitive and supportive. This approach ensures that every element—layout, color, spacing, and hierarchy—works together to deliver clarity and emotional connection rather than noise or confusion.",
+          "framerName": "Post Body",
+          "y": 1553
+        },
+        {
+          "tag": "p",
+          "text": "When ideas are shaped through research-driven insights and consistent refinement, they evolve into experiences that not only look polished but also function seamlessly in real-world scenarios. A thoughtful design process encourages collaboration, invites iteration, and ultimately produces solutions that resonate with audiences on a deeper level. This alignment between human needs and visual strategy is what allows modern brands to build trust, and stand out in increasingly crowded digital landscapes.",
+          "framerName": "Post Body",
+          "y": 1713
+        },
+        {
+          "tag": "p",
+          "text": "\"I've been using this product for a month now, and I can honestly say it's changed my life. The results are incredible, and I couldn't be happier. Highly recommend!\"",
+          "framerName": "Testimonial",
+          "y": 1962
+        },
+        {
+          "tag": "h4",
+          "text": "Natalie Brooks",
+          "framerName": "Text Wrapper",
+          "y": 2119
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Manager",
+          "framerName": "Text Wrapper",
+          "y": 2150
+        },
+        {
+          "tag": "p",
+          "text": "Every project begins with a set of constraints—technical limitations, brand guidelines, business goals, or user expectations—and it’s within these boundaries that creativity truly flourishes. Designers examine problems from multiple angles, searching for patterns that reveal underlying opportunities. Through user research, prototyping, and testing, raw ideas start gaining structure and clarity. This process ensures that design decisions are not arbitrary but carefully crafted responses to actual needs.",
+          "framerName": "Post Body",
+          "y": 2234
+        },
+        {
+          "tag": "p",
+          "text": "Once insights are synthesized, they become the foundation for building systems that communicate with precision and purpose. Effective design does more than simply attract attention; it guides behavior, enhances usability, and strengthens the relationship between brand and audience. By approaching each challenge with curiosity and intention, designers create solutions that not only meet immediate project goals but also offer long-term value, scalability, and emotional resonance.",
+          "framerName": "Post Body",
+          "y": 2393
+        },
+        {
+          "tag": "h2",
+          "text": "Revolutionise your checkout with new features.",
+          "framerName": "Post Body",
+          "y": 3186
+        },
+        {
+          "tag": "p",
+          "text": "A cohesive visual system is essential for brands that aim to communicate with authenticity and confidence across multiple platforms. When typography, color, spacing, and tone follow a unified logic, they give users a sense of familiarity and reliability. This consistency reduces cognitive load, allowing customers to focus on the message rather than deciphering the interface. Such systems also streamline creative workflows, ensuring that new assets feel aligned with the brand’s identity.",
+          "framerName": "Post Body",
+          "y": 3251
+        },
+        {
+          "tag": "p",
+          "text": "Over time, these frameworks become living structures that adapt and expand as the brand evolves. By grounding design decisions in strategy and user understanding, companies build foundations strong enough to support future campaigns, new products, and changing market demands. A well-developed system ultimately becomes more than a set of guidelines—it becomes a storytelling tool that strengthens recognition, elevates trust, and fuels long-term engagement.",
+          "framerName": "Post Body",
+          "y": 3410
+        },
+        {
+          "tag": "h2",
+          "text": "Other Posts",
+          "framerName": "Heading Wrapper",
+          "y": 3714
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3726
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3746
+        },
+        {
+          "tag": "h3",
+          "text": "Design choices that age well and the ones you will regret later.",
+          "framerName": "Text Wrapper",
+          "y": 4170
+        },
+        {
+          "tag": "p",
+          "text": "Useful takeaways for product and web design work. From layout rhythm to final finishing touches.",
+          "framerName": "Text Wrapper",
+          "y": 4247
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "p",
+          "text": "DESIGN",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "h3",
+          "text": "Small design decisions that quietly change the entire experience.",
+          "framerName": "Text Wrapper",
+          "y": 4170
+        },
+        {
+          "tag": "p",
+          "text": "A curated mix of patterns I return to often. Use them to improve clarity, consistency, and flow.",
+          "framerName": "Text Wrapper",
+          "y": 4247
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "p",
+          "text": "ILLUSTRATION",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 4842
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 5071
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5210
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5230
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 5247
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 5458
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 5461
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    },
+    "small-design-decisions-that-quietly-change-the-entire-experience": {
+      "route": "/blog/small-design-decisions-that-quietly-change-the-entire-experience",
+      "title": "Small design decisions that quietly change the entire experience. - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/blog-images/MlkkpFmfbZAvC9YEs18HVVquCIY.jpg",
+          "w": 1200,
+          "h": 795,
+          "x": 120,
+          "y": 579,
+          "framerName": "Main Image"
+        },
+        {
+          "localPath": "/assets/blog-images/OeeeCejnOBedT6TPNk26SYfN9o.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 611,
+          "y": 2114,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/blog-images/miqwlzw07l1gsq5LXcAAZXI8YGA.jpg",
+          "w": 850,
+          "h": 563,
+          "x": 295,
+          "y": 2583,
+          "framerName": "Post Body"
+        },
+        {
+          "localPath": "/assets/blog-images/zB1aB1bieaeEXckzzeQWLpNI32k.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 200,
+          "y": 3804,
+          "framerName": "Post Image"
+        },
+        {
+          "localPath": "/assets/blog-images/0hVDH3K70mVNF1mg99Vs99nqAbk.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 740,
+          "y": 3804,
+          "framerName": "Post Image"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "p",
+          "text": "ILLUSTRATION",
+          "framerName": "Meta",
+          "y": 245
+        },
+        {
+          "tag": "h1",
+          "text": "Small design decisions that quietly change the entire experience.",
+          "framerName": "Title",
+          "y": 291
+        },
+        {
+          "tag": "p",
+          "text": "A curated mix of patterns I return to often. Use them to improve clarity, consistency, and flow.",
+          "framerName": "Post Headline",
+          "y": 439
+        },
+        {
+          "tag": "h2",
+          "text": "How thoughtful design transforms complex ideas into meaningful, user-focused experiences.",
+          "framerName": "Post Body",
+          "y": 1444
+        },
+        {
+          "tag": "p",
+          "text": "Purposeful design begins long before any visuals are created; it starts with understanding the needs, motivations, and frustrations of the people who will interact with the final product. By breaking down complex information into clear, digestible components, designers can guide users through experiences that feel intuitive and supportive. This approach ensures that every element—layout, color, spacing, and hierarchy—works together to deliver clarity and emotional connection rather than noise or confusion.",
+          "framerName": "Post Body",
+          "y": 1553
+        },
+        {
+          "tag": "p",
+          "text": "When ideas are shaped through research-driven insights and consistent refinement, they evolve into experiences that not only look polished but also function seamlessly in real-world scenarios. A thoughtful design process encourages collaboration, invites iteration, and ultimately produces solutions that resonate with audiences on a deeper level. This alignment between human needs and visual strategy is what allows modern brands to build trust, and stand out in increasingly crowded digital landscapes.",
+          "framerName": "Post Body",
+          "y": 1713
+        },
+        {
+          "tag": "p",
+          "text": "“From the very beginning the collaboration felt effortless. Every idea was carefully refined into something meaningful, and the final result was exactly what we hoped for.”",
+          "framerName": "Testimonial",
+          "y": 1962
+        },
+        {
+          "tag": "h4",
+          "text": "Daniel Foster",
+          "framerName": "Text Wrapper",
+          "y": 2119
+        },
+        {
+          "tag": "p",
+          "text": "Startup Founder",
+          "framerName": "Text Wrapper",
+          "y": 2150
+        },
+        {
+          "tag": "p",
+          "text": "Every project begins with a set of constraints—technical limitations, brand guidelines, business goals, or user expectations—and it’s within these boundaries that creativity truly flourishes. Designers examine problems from multiple angles, searching for patterns that reveal underlying opportunities. Through user research, prototyping, and testing, raw ideas start gaining structure and clarity. This process ensures that design decisions are not arbitrary but carefully crafted responses to actual needs.",
+          "framerName": "Post Body",
+          "y": 2234
+        },
+        {
+          "tag": "p",
+          "text": "Once insights are synthesized, they become the foundation for building systems that communicate with precision and purpose. Effective design does more than simply attract attention; it guides behavior, enhances usability, and strengthens the relationship between brand and audience. By approaching each challenge with curiosity and intention, designers create solutions that not only meet immediate project goals but also offer long-term value, scalability, and emotional resonance.",
+          "framerName": "Post Body",
+          "y": 2393
+        },
+        {
+          "tag": "h2",
+          "text": "Revolutionise your checkout with new features.",
+          "framerName": "Post Body",
+          "y": 3186
+        },
+        {
+          "tag": "p",
+          "text": "A cohesive visual system is essential for brands that aim to communicate with authenticity and confidence across multiple platforms. When typography, color, spacing, and tone follow a unified logic, they give users a sense of familiarity and reliability. This consistency reduces cognitive load, allowing customers to focus on the message rather than deciphering the interface. Such systems also streamline creative workflows, ensuring that new assets feel aligned with the brand’s identity.",
+          "framerName": "Post Body",
+          "y": 3251
+        },
+        {
+          "tag": "p",
+          "text": "Over time, these frameworks become living structures that adapt and expand as the brand evolves. By grounding design decisions in strategy and user understanding, companies build foundations strong enough to support future campaigns, new products, and changing market demands. A well-developed system ultimately becomes more than a set of guidelines—it becomes a storytelling tool that strengthens recognition, elevates trust, and fuels long-term engagement.",
+          "framerName": "Post Body",
+          "y": 3410
+        },
+        {
+          "tag": "h2",
+          "text": "Other Posts",
+          "framerName": "Heading Wrapper",
+          "y": 3714
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3726
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3746
+        },
+        {
+          "tag": "h3",
+          "text": "Design choices that age well and the ones you will regret later.",
+          "framerName": "Text Wrapper",
+          "y": 4170
+        },
+        {
+          "tag": "p",
+          "text": "Useful takeaways for product and web design work. From layout rhythm to final finishing touches.",
+          "framerName": "Text Wrapper",
+          "y": 4247
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "p",
+          "text": "DESIGN",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "h3",
+          "text": "Difference between what looks good and what actually works.",
+          "framerName": "Text Wrapper",
+          "y": 4170
+        },
+        {
+          "tag": "p",
+          "text": "Quick inspiration with real-world context behind it. Practical examples you can apply right away.",
+          "framerName": "Text Wrapper",
+          "y": 4247
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "p",
+          "text": "FRAMER",
+          "framerName": "Post Footer",
+          "y": 4360
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 4842
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 5071
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5210
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5230
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 5247
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 5458
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 5461
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    },
+    "what-i-learned-rebuilding-the-page-more-times-than-expected": {
+      "route": "/blog/what-i-learned-rebuilding-the-page-more-times-than-expected",
+      "title": "What I learned rebuilding the page more times than expected. - Woozy",
+      "images": [
+        {
+          "localPath": "/assets/blog-images/Oh75e94NNxiHgHSuFLsofzstaY.jpg",
+          "w": 1200,
+          "h": 800,
+          "x": 120,
+          "y": 579,
+          "framerName": "Main Image"
+        },
+        {
+          "localPath": "/assets/blog-images/6lFzpUPJ2cPz2ba3EGHWArC8cdU.jpg",
+          "w": 70,
+          "h": 70,
+          "x": 597,
+          "y": 2119,
+          "framerName": "Author Info"
+        },
+        {
+          "localPath": "/assets/blog-images/miqwlzw07l1gsq5LXcAAZXI8YGA.jpg",
+          "w": 850,
+          "h": 563,
+          "x": 295,
+          "y": 2588,
+          "framerName": "Post Body"
+        },
+        {
+          "localPath": "/assets/blog-images/zB1aB1bieaeEXckzzeQWLpNI32k.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 200,
+          "y": 3809,
+          "framerName": "Post Image"
+        },
+        {
+          "localPath": "/assets/blog-images/MlkkpFmfbZAvC9YEs18HVVquCIY.jpg",
+          "w": 500,
+          "h": 331,
+          "x": 740,
+          "y": 3809,
+          "framerName": "Post Image"
+        }
+      ],
+      "texts": [
+        {
+          "tag": "p",
+          "text": "FRAMER",
+          "framerName": "Meta",
+          "y": 245
+        },
+        {
+          "tag": "h1",
+          "text": "What I learned rebuilding the page more times than expected.",
+          "framerName": "Title",
+          "y": 291
+        },
+        {
+          "tag": "p",
+          "text": "Clean, practical ideas for building smoother pages. Small details, better structure, and faster decisions.",
+          "framerName": "Post Headline",
+          "y": 439
+        },
+        {
+          "tag": "h2",
+          "text": "How thoughtful design transforms complex ideas into meaningful, user-focused experiences.",
+          "framerName": "Post Body",
+          "y": 1449
+        },
+        {
+          "tag": "p",
+          "text": "Purposeful design begins long before any visuals are created; it starts with understanding the needs, motivations, and frustrations of the people who will interact with the final product. By breaking down complex information into clear, digestible components, designers can guide users through experiences that feel intuitive and supportive. This approach ensures that every element—layout, color, spacing, and hierarchy—works together to deliver clarity and emotional connection rather than noise or confusion.",
+          "framerName": "Post Body",
+          "y": 1558
+        },
+        {
+          "tag": "p",
+          "text": "When ideas are shaped through research-driven insights and consistent refinement, they evolve into experiences that not only look polished but also function seamlessly in real-world scenarios. A thoughtful design process encourages collaboration, invites iteration, and ultimately produces solutions that resonate with audiences on a deeper level. This alignment between human needs and visual strategy is what allows modern brands to build trust, and stand out in increasingly crowded digital landscapes.",
+          "framerName": "Post Body",
+          "y": 1718
+        },
+        {
+          "tag": "p",
+          "text": "\"I've been using this product for a month now, and I can honestly say it's changed my life. The results are incredible, and I couldn't be happier. Highly recommend!\"",
+          "framerName": "Testimonial",
+          "y": 1967
+        },
+        {
+          "tag": "h4",
+          "text": "Natalie Brooks",
+          "framerName": "Text Wrapper",
+          "y": 2124
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Manager",
+          "framerName": "Text Wrapper",
+          "y": 2155
+        },
+        {
+          "tag": "p",
+          "text": "Every project begins with a set of constraints—technical limitations, brand guidelines, business goals, or user expectations—and it’s within these boundaries that creativity truly flourishes. Designers examine problems from multiple angles, searching for patterns that reveal underlying opportunities. Through user research, prototyping, and testing, raw ideas start gaining structure and clarity. This process ensures that design decisions are not arbitrary but carefully crafted responses to actual needs.",
+          "framerName": "Post Body",
+          "y": 2239
+        },
+        {
+          "tag": "p",
+          "text": "Once insights are synthesized, they become the foundation for building systems that communicate with precision and purpose. Effective design does more than simply attract attention; it guides behavior, enhances usability, and strengthens the relationship between brand and audience. By approaching each challenge with curiosity and intention, designers create solutions that not only meet immediate project goals but also offer long-term value, scalability, and emotional resonance.",
+          "framerName": "Post Body",
+          "y": 2398
+        },
+        {
+          "tag": "h2",
+          "text": "Revolutionise your checkout with new features.",
+          "framerName": "Post Body",
+          "y": 3191
+        },
+        {
+          "tag": "p",
+          "text": "A cohesive visual system is essential for brands that aim to communicate with authenticity and confidence across multiple platforms. When typography, color, spacing, and tone follow a unified logic, they give users a sense of familiarity and reliability. This consistency reduces cognitive load, allowing customers to focus on the message rather than deciphering the interface. Such systems also streamline creative workflows, ensuring that new assets feel aligned with the brand’s identity.",
+          "framerName": "Post Body",
+          "y": 3256
+        },
+        {
+          "tag": "p",
+          "text": "Over time, these frameworks become living structures that adapt and expand as the brand evolves. By grounding design decisions in strategy and user understanding, companies build foundations strong enough to support future campaigns, new products, and changing market demands. A well-developed system ultimately becomes more than a set of guidelines—it becomes a storytelling tool that strengthens recognition, elevates trust, and fuels long-term engagement.",
+          "framerName": "Post Body",
+          "y": 3415
+        },
+        {
+          "tag": "h2",
+          "text": "Other Posts",
+          "framerName": "Heading Wrapper",
+          "y": 3719
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3731
+        },
+        {
+          "tag": "p",
+          "text": "See All Posts",
+          "framerName": "Text",
+          "y": 3751
+        },
+        {
+          "tag": "h3",
+          "text": "Design choices that age well and the ones you will regret later.",
+          "framerName": "Text Wrapper",
+          "y": 4175
+        },
+        {
+          "tag": "p",
+          "text": "Useful takeaways for product and web design work. From layout rhythm to final finishing touches.",
+          "framerName": "Text Wrapper",
+          "y": 4252
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4365
+        },
+        {
+          "tag": "p",
+          "text": "DESIGN",
+          "framerName": "Post Footer",
+          "y": 4365
+        },
+        {
+          "tag": "h3",
+          "text": "Small design decisions that quietly change the entire experience.",
+          "framerName": "Text Wrapper",
+          "y": 4175
+        },
+        {
+          "tag": "p",
+          "text": "A curated mix of patterns I return to often. Use them to improve clarity, consistency, and flow.",
+          "framerName": "Text Wrapper",
+          "y": 4252
+        },
+        {
+          "tag": "p",
+          "text": "FEB 7, 2026",
+          "framerName": "Post Footer",
+          "y": 4365
+        },
+        {
+          "tag": "p",
+          "text": "ILLUSTRATION",
+          "framerName": "Post Footer",
+          "y": 4365
+        },
+        {
+          "tag": "h2",
+          "text": "Let's talk about your project.",
+          "framerName": "Text Wrapper",
+          "y": 4847
+        },
+        {
+          "tag": "p",
+          "text": "Got a project in mind? Let's create something great. We can transform that idea into real product.",
+          "framerName": "Text Wrapper",
+          "y": 5076
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5215
+        },
+        {
+          "tag": "p",
+          "text": "Get in Touch",
+          "framerName": "Text",
+          "y": 5235
+        },
+        {
+          "tag": "p",
+          "text": "and make it real together",
+          "framerName": "Main Wrapper",
+          "y": 5252
+        },
+        {
+          "tag": "p",
+          "text": "© Meeko by elemis. Powered by Framer.",
+          "framerName": "Copyright",
+          "y": 5463
+        },
+        {
+          "tag": "a",
+          "text": "elemis",
+          "framerName": "Copyright",
+          "y": 5466
+        },
+        {
+          "tag": "p",
+          "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+          "framerName": "Content",
+          "y": 861
+        }
+      ]
+    }
+  }
+}

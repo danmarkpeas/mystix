@@ -1,0 +1,279 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #06020E;
+  --bg-secondary: #0F0722;
+  --bg-panel: #160B30;
+  --neon-violet: #B829FF;
+  --neon-magenta: #D946EF;
+  --neon-cyan: #00F0FF;
+  --neon-gold: #E5A95E;
+  --neon-pink: #FF36D9;
+  --neon-green: #42E8AB;
+  --text-primary: #F9F6FF;
+  --text-secondary: #B8A9D9;
+  --border-subtle: rgba(184, 41, 255, 0.24);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #06020E;
+  color: #F9F6FF;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #06020E;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(184, 41, 255, 0.22) 0%, rgba(15, 7, 34, 0.6) 45%, rgba(6, 2, 14, 1) 85%);
+  color: #F9F6FF;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Uncut Sans Variable', 'Uncut Sans', 'Space Grotesk', system-ui, sans-serif;
+  letter-spacing: -0.025em;
+}
+
+/* Futuristic Cosmic Purple & Gold-Trimmed Luxury Panels */
+.mystix-panel {
+  background: linear-gradient(155deg, rgba(24, 11, 52, 0.90) 0%, rgba(11, 5, 26, 0.95) 100%);
+  border: 1px solid rgba(184, 41, 255, 0.28);
+  box-shadow:
+    0 20px 55px -15px rgba(0, 0, 0, 0.88),
+    0 0 30px -10px rgba(184, 41, 255, 0.22),
+    inset 0 1px 0 0 rgba(229, 169, 94, 0.22);
+  backdrop-filter: blur(16px);
+}
+
+.mystix-panel-interactive {
+  background: linear-gradient(155deg, rgba(24, 11, 52, 0.88) 0%, rgba(11, 5, 26, 0.94) 100%);
+  border: 1px solid rgba(184, 41, 255, 0.26);
+  box-shadow:
+    0 16px 40px -12px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 0 rgba(229, 169, 94, 0.18);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 240ms ease,
+              box-shadow 240ms ease;
+}
+
+.mystix-panel-interactive:hover {
+  border-color: rgba(217, 70, 239, 0.68);
+  box-shadow:
+    0 22px 52px -12px rgba(184, 41, 255, 0.38),
+    0 0 26px -4px rgba(0, 240, 255, 0.26),
+    inset 0 1px 0 0 rgba(243, 193, 120, 0.38);
+}
+
+/* Tilted Holographic Glass Screen (Matches Reference Image Floating Tech Screens) */
+.mystix-holo-screen {
+  background: linear-gradient(
+    135deg,
+    rgba(184, 41, 255, 0.16) 0%,
+    rgba(15, 7, 34, 0.72) 55%,
+    rgba(0, 240, 255, 0.14) 100%
+  );
+  border: 1px solid rgba(184, 41, 255, 0.45);
+  box-shadow:
+    0 0 24px -4px rgba(184, 41, 255, 0.42),
+    inset 0 0 18px rgba(0, 240, 255, 0.14);
+  backdrop-filter: blur(10px);
+}
+
+.mystix-holo-screen:hover {
+  border-color: rgba(0, 240, 255, 0.85);
+  box-shadow:
+    0 0 32px -2px rgba(0, 240, 255, 0.55),
+    0 0 40px -4px rgba(184, 41, 255, 0.5),
+    inset 0 0 22px rgba(217, 70, 239, 0.28);
+}
+
+/* Perspective Cyber Grid Background & Reflective Magenta-Cyan Floor */
+.mystix-grid-bg {
+  background-size: 56px 56px;
+  background-image:
+    linear-gradient(to right, rgba(184, 41, 255, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 240, 255, 0.07) 1px, transparent 1px);
+}
+
+.mystix-perspective-floor {
+  background-size: 60px 60px;
+  background-image:
+    linear-gradient(to right, rgba(217, 70, 239, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 240, 255, 0.22) 1px, transparent 1px);
+  transform: perspective(580px) rotateX(68deg);
+  transform-origin: center top;
+  mask-image: radial-gradient(ellipse at 50% 25%, black 20%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 25%, black 20%, transparent 75%);
+}
+
+/* Holographic Light Sweep Animation */
+@keyframes mystixLightSweep {
+  0% {
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  45%, 100% {
+    transform: translateX(220%) skewX(-20deg);
+  }
+}
+
+.mystix-light-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.mystix-light-sweep::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(243, 193, 120, 0.22),
+    rgba(255, 255, 255, 0.18),
+    transparent
+  );
+  animation: mystixLightSweep 5.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes mystixPulseHalo {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(0.97);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+.mystix-halo-pulse {
+  animation: mystixPulseHalo 4.2s ease-in-out infinite;
+}
+
+@keyframes mystixFloatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.mystix-float-slow {
+  animation: mystixFloatSlow 4.8s ease-in-out infinite;
+}
+
+@keyframes mystixHoloProductFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(2.6deg);
+  }
+}
+
+@keyframes mystixChestHoverFloat {
+  0%, 100% {
+    transform: translateY(0px) rotateZ(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotateZ(0.6deg);
+  }
+}
+
+.mystix-chest-float {
+  animation: mystixChestHoverFloat 4.6s ease-in-out infinite;
+}
+
+@keyframes mystixSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.mystix-spin-slow {
+  animation: mystixSpinSlow 24s linear infinite;
+}
+
+/* Infinite Glowing Running Edge Border Box */
+@keyframes mystixRunningEdgeSpin {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+.mystix-running-edge-box {
+  position: relative;
+  border-radius: 1.25rem;
+  padding: 2px;
+  overflow: hidden;
+  box-shadow: 0 22px 50px -12px rgba(0, 0, 0, 0.92);
+}
+
+.mystix-running-edge-box::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 220%;
+  height: 360%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 65deg,
+    #13CFFF 105deg,
+    #FFD54F 140deg,
+    #F5B96D 165deg,
+    transparent 195deg,
+    transparent 255deg,
+    #BD25FF 295deg,
+    #FFD54F 335deg,
+    transparent 360deg
+  );
+  animation: mystixRunningEdgeSpin 4.2s linear infinite;
+  pointer-events: none;
+}
+
+.mystix-running-edge-inner {
+  position: relative;
+  z-index: 1;
+  border-radius: calc(1.25rem - 2px);
+  background: #0B0518;
+}
+
+/* Reduced Motion Global Support */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html.reduce-motion *,
+html.reduce-motion ::before,
+html.reduce-motion ::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}

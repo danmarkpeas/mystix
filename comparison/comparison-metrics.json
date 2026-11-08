@@ -1,0 +1,930 @@
+{
+  "timestamp": "2026-11-05T10:40:04.471Z",
+  "consoleErrors": [],
+  "pageErrors": [],
+  "brokenImages": [],
+  "overflowCount": 0,
+  "responsiveOverflowChecks": [
+    {
+      "viewport": "1920x1080",
+      "route": "/",
+      "innerWidth": 1920,
+      "scrollWidth": 1920,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1920x1080",
+      "route": "/home-2",
+      "innerWidth": 1920,
+      "scrollWidth": 1920,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1920x1080",
+      "route": "/home-3",
+      "innerWidth": 1920,
+      "scrollWidth": 1920,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1920x1080",
+      "route": "/projects",
+      "innerWidth": 1920,
+      "scrollWidth": 1920,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1920x1080",
+      "route": "/projects-2",
+      "innerWidth": 1920,
+      "scrollWidth": 1920,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1920x1080",
+      "route": "/blog",
+      "innerWidth": 1920,
+      "scrollWidth": 1920,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1920x1080",
+      "route": "/contact",
+      "innerWidth": 1920,
+      "scrollWidth": 1920,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1920x1080",
+      "route": "/404",
+      "innerWidth": 1920,
+      "scrollWidth": 1920,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "route": "/",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "route": "/home-2",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "route": "/home-3",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "route": "/projects",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "route": "/projects-2",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "route": "/blog",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "route": "/contact",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "route": "/404",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1366x768",
+      "route": "/",
+      "innerWidth": 1366,
+      "scrollWidth": 1366,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1366x768",
+      "route": "/home-2",
+      "innerWidth": 1366,
+      "scrollWidth": 1366,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1366x768",
+      "route": "/home-3",
+      "innerWidth": 1366,
+      "scrollWidth": 1366,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1366x768",
+      "route": "/projects",
+      "innerWidth": 1366,
+      "scrollWidth": 1366,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1366x768",
+      "route": "/projects-2",
+      "innerWidth": 1366,
+      "scrollWidth": 1366,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1366x768",
+      "route": "/blog",
+      "innerWidth": 1366,
+      "scrollWidth": 1366,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1366x768",
+      "route": "/contact",
+      "innerWidth": 1366,
+      "scrollWidth": 1366,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1366x768",
+      "route": "/404",
+      "innerWidth": 1366,
+      "scrollWidth": 1366,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1024x768",
+      "route": "/",
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1024x768",
+      "route": "/home-2",
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1024x768",
+      "route": "/home-3",
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1024x768",
+      "route": "/projects",
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1024x768",
+      "route": "/projects-2",
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1024x768",
+      "route": "/blog",
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1024x768",
+      "route": "/contact",
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "1024x768",
+      "route": "/404",
+      "innerWidth": 1024,
+      "scrollWidth": 1024,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "route": "/",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "route": "/home-2",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "route": "/home-3",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "route": "/projects",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "route": "/projects-2",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "route": "/blog",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "route": "/contact",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "route": "/404",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "430x932",
+      "route": "/",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "430x932",
+      "route": "/home-2",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "430x932",
+      "route": "/home-3",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "430x932",
+      "route": "/projects",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "430x932",
+      "route": "/projects-2",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "430x932",
+      "route": "/blog",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "430x932",
+      "route": "/contact",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "430x932",
+      "route": "/404",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "390x844",
+      "route": "/",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "390x844",
+      "route": "/home-2",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "390x844",
+      "route": "/home-3",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "390x844",
+      "route": "/projects",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "390x844",
+      "route": "/projects-2",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "390x844",
+      "route": "/blog",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "390x844",
+      "route": "/contact",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "390x844",
+      "route": "/404",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "375x812",
+      "route": "/",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "375x812",
+      "route": "/home-2",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "375x812",
+      "route": "/home-3",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "375x812",
+      "route": "/projects",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "375x812",
+      "route": "/projects-2",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "375x812",
+      "route": "/blog",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "375x812",
+      "route": "/contact",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "hasOverflow": false
+    },
+    {
+      "viewport": "375x812",
+      "route": "/404",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "hasOverflow": false
+    }
+  ],
+  "comparisonResults": [
+    {
+      "route": "/",
+      "slug": "home",
+      "viewport": "1440x900",
+      "topViewportComparison": {
+        "refWidth": 1440,
+        "refHeight": 900,
+        "localWidth": 1440,
+        "localHeight": 900,
+        "heightDelta": 0,
+        "comparedWidth": 1440,
+        "comparedHeight": 900,
+        "diffPixels": 22754,
+        "totalPixels": 1296000,
+        "similarityPercent": 98.24
+      },
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 10414,
+        "localWidth": 1440,
+        "localHeight": 10474,
+        "heightDelta": 60,
+        "comparedWidth": 1440,
+        "comparedHeight": 10414,
+        "diffPixels": 927107,
+        "totalPixels": 14996160,
+        "similarityPercent": 93.82
+      }
+    },
+    {
+      "route": "/home-2",
+      "slug": "home-2",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 9977,
+        "localWidth": 1440,
+        "localHeight": 9946,
+        "heightDelta": -31,
+        "comparedWidth": 1440,
+        "comparedHeight": 9946,
+        "diffPixels": 746132,
+        "totalPixels": 14322240,
+        "similarityPercent": 94.79
+      }
+    },
+    {
+      "route": "/home-3",
+      "slug": "home-3",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 8584,
+        "localWidth": 1440,
+        "localHeight": 8589,
+        "heightDelta": 5,
+        "comparedWidth": 1440,
+        "comparedHeight": 8584,
+        "diffPixels": 904377,
+        "totalPixels": 12360960,
+        "similarityPercent": 92.68
+      }
+    },
+    {
+      "route": "/projects",
+      "slug": "projects",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 3024,
+        "localWidth": 1440,
+        "localHeight": 3023,
+        "heightDelta": -1,
+        "comparedWidth": 1440,
+        "comparedHeight": 3023,
+        "diffPixels": 76853,
+        "totalPixels": 4353120,
+        "similarityPercent": 98.23
+      }
+    },
+    {
+      "route": "/projects-2",
+      "slug": "projects-2",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 4078,
+        "localWidth": 1440,
+        "localHeight": 4045,
+        "heightDelta": -33,
+        "comparedWidth": 1440,
+        "comparedHeight": 4045,
+        "diffPixels": 430850,
+        "totalPixels": 5824800,
+        "similarityPercent": 92.6
+      }
+    },
+    {
+      "route": "/blog",
+      "slug": "blog",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 3636,
+        "localWidth": 1440,
+        "localHeight": 3683,
+        "heightDelta": 47,
+        "comparedWidth": 1440,
+        "comparedHeight": 3636,
+        "diffPixels": 542133,
+        "totalPixels": 5235840,
+        "similarityPercent": 89.65
+      }
+    },
+    {
+      "route": "/contact",
+      "slug": "contact",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 3173,
+        "localWidth": 1440,
+        "localHeight": 3197,
+        "heightDelta": 24,
+        "comparedWidth": 1440,
+        "comparedHeight": 3173,
+        "diffPixels": 155659,
+        "totalPixels": 4569120,
+        "similarityPercent": 96.59
+      }
+    },
+    {
+      "route": "/projects/the-big-shake",
+      "slug": "projects__the-big-shake",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 7086,
+        "localWidth": 1440,
+        "localHeight": 7145,
+        "heightDelta": 59,
+        "comparedWidth": 1440,
+        "comparedHeight": 7086,
+        "diffPixels": 1004350,
+        "totalPixels": 10203840,
+        "similarityPercent": 90.16
+      }
+    },
+    {
+      "route": "/projects/transparent-things",
+      "slug": "projects__transparent-things",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 6628,
+        "localWidth": 1440,
+        "localHeight": 6688,
+        "heightDelta": 60,
+        "comparedWidth": 1440,
+        "comparedHeight": 6628,
+        "diffPixels": 1125938,
+        "totalPixels": 9544320,
+        "similarityPercent": 88.2
+      }
+    },
+    {
+      "route": "/projects/phantom-limb",
+      "slug": "projects__phantom-limb",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 6572,
+        "localWidth": 1440,
+        "localHeight": 6632,
+        "heightDelta": 60,
+        "comparedWidth": 1440,
+        "comparedHeight": 6572,
+        "diffPixels": 1199677,
+        "totalPixels": 9463680,
+        "similarityPercent": 87.32
+      }
+    },
+    {
+      "route": "/projects/heat-lightning",
+      "slug": "projects__heat-lightning",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 6872,
+        "localWidth": 1440,
+        "localHeight": 6932,
+        "heightDelta": 60,
+        "comparedWidth": 1440,
+        "comparedHeight": 6872,
+        "diffPixels": 1222141,
+        "totalPixels": 9895680,
+        "similarityPercent": 87.65
+      }
+    },
+    {
+      "route": "/projects/koolbloom",
+      "slug": "projects__koolbloom",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 7129,
+        "localWidth": 1440,
+        "localHeight": 7188,
+        "heightDelta": 59,
+        "comparedWidth": 1440,
+        "comparedHeight": 7129,
+        "diffPixels": 797085,
+        "totalPixels": 10265760,
+        "similarityPercent": 92.24
+      }
+    },
+    {
+      "route": "/projects/mindflower",
+      "slug": "projects__mindflower",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 6399,
+        "localWidth": 1440,
+        "localHeight": 6459,
+        "heightDelta": 60,
+        "comparedWidth": 1440,
+        "comparedHeight": 6399,
+        "diffPixels": 683370,
+        "totalPixels": 9214560,
+        "similarityPercent": 92.58
+      }
+    },
+    {
+      "route": "/blog/design-choices-that-age-well-and-the-ones-you-will-regret-later",
+      "slug": "blog__design-choices-that-age-well-and-the-ones-you-will-regret-later",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 5526,
+        "localWidth": 1440,
+        "localHeight": 5526,
+        "heightDelta": 0,
+        "comparedWidth": 1440,
+        "comparedHeight": 5526,
+        "diffPixels": 350940,
+        "totalPixels": 7957440,
+        "similarityPercent": 95.59
+      }
+    },
+    {
+      "route": "/blog/small-design-decisions-that-quietly-change-the-entire-experience",
+      "slug": "blog__small-design-decisions-that-quietly-change-the-entire-experience",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 5526,
+        "localWidth": 1440,
+        "localHeight": 5588,
+        "heightDelta": 62,
+        "comparedWidth": 1440,
+        "comparedHeight": 5526,
+        "diffPixels": 930716,
+        "totalPixels": 7957440,
+        "similarityPercent": 88.3
+      }
+    },
+    {
+      "route": "/blog/difference-between-what-looks-good-and-what-actually-works",
+      "slug": "blog__difference-between-what-looks-good-and-what-actually-works",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 5526,
+        "localWidth": 1440,
+        "localHeight": 5526,
+        "heightDelta": 0,
+        "comparedWidth": 1440,
+        "comparedHeight": 5526,
+        "diffPixels": 335781,
+        "totalPixels": 7957440,
+        "similarityPercent": 95.78
+      }
+    },
+    {
+      "route": "/blog/what-i-learned-rebuilding-the-page-more-times-than-expected",
+      "slug": "blog__what-i-learned-rebuilding-the-page-more-times-than-expected",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 5531,
+        "localWidth": 1440,
+        "localHeight": 5531,
+        "heightDelta": 0,
+        "comparedWidth": 1440,
+        "comparedHeight": 5531,
+        "diffPixels": 349598,
+        "totalPixels": 7964640,
+        "similarityPercent": 95.61
+      }
+    },
+    {
+      "route": "/blog/design-systems-aren%E2%80%99t-about-rules-they%E2%80%99re-about-reducing-noise",
+      "slug": "blog__design-systems-aren%E2%80%99t-about-rules-they%E2%80%99re-about-reducing-noise",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 5526,
+        "localWidth": 1440,
+        "localHeight": 5526,
+        "heightDelta": 0,
+        "comparedWidth": 1440,
+        "comparedHeight": 5526,
+        "diffPixels": 351042,
+        "totalPixels": 7957440,
+        "similarityPercent": 95.59
+      }
+    },
+    {
+      "route": "/blog/how-real-projects-reshape-your-thinking-more-than-tutorials",
+      "slug": "blog__how-real-projects-reshape-your-thinking-more-than-tutorials",
+      "viewport": "1440x900",
+      "topViewportComparison": null,
+      "fullPageComparison": {
+        "refWidth": 1440,
+        "refHeight": 5526,
+        "localWidth": 1440,
+        "localHeight": 5526,
+        "heightDelta": 0,
+        "comparedWidth": 1440,
+        "comparedHeight": 5526,
+        "diffPixels": 346550,
+        "totalPixels": 7957440,
+        "similarityPercent": 95.64
+      }
+    },
+    {
+      "route": "/",
+      "slug": "home",
+      "viewport": "768x1024",
+      "fullPageComparison": {
+        "refWidth": 768,
+        "refHeight": 12149,
+        "localWidth": 768,
+        "localHeight": 12237,
+        "heightDelta": 88,
+        "comparedWidth": 768,
+        "comparedHeight": 12149,
+        "diffPixels": 1272383,
+        "totalPixels": 9330432,
+        "similarityPercent": 86.36
+      }
+    },
+    {
+      "route": "/home-2",
+      "slug": "home-2",
+      "viewport": "768x1024",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/home-3",
+      "slug": "home-3",
+      "viewport": "768x1024",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/projects",
+      "slug": "projects",
+      "viewport": "768x1024",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/projects-2",
+      "slug": "projects-2",
+      "viewport": "768x1024",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/blog",
+      "slug": "blog",
+      "viewport": "768x1024",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/contact",
+      "slug": "contact",
+      "viewport": "768x1024",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/404",
+      "slug": "404",
+      "viewport": "768x1024",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/",
+      "slug": "home",
+      "viewport": "390x844",
+      "fullPageComparison": {
+        "refWidth": 390,
+        "refHeight": 12861,
+        "localWidth": 390,
+        "localHeight": 13143,
+        "heightDelta": 282,
+        "comparedWidth": 390,
+        "comparedHeight": 12861,
+        "diffPixels": 613258,
+        "totalPixels": 5015790,
+        "similarityPercent": 87.77
+      }
+    },
+    {
+      "route": "/home-2",
+      "slug": "home-2",
+      "viewport": "390x844",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/home-3",
+      "slug": "home-3",
+      "viewport": "390x844",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/projects",
+      "slug": "projects",
+      "viewport": "390x844",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/projects-2",
+      "slug": "projects-2",
+      "viewport": "390x844",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/blog",
+      "slug": "blog",
+      "viewport": "390x844",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/contact",
+      "slug": "contact",
+      "viewport": "390x844",
+      "fullPageComparison": null
+    },
+    {
+      "route": "/404",
+      "slug": "404",
+      "viewport": "390x844",
+      "fullPageComparison": null
+    }
+  ]
+}
