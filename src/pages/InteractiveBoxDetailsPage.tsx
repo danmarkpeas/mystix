@@ -15,6 +15,7 @@ import {
   RefreshCcw,
   FileText,
   MapPin,
+  Eye,
 } from 'lucide-react';
 import { useMystixStore } from '../store/useMystixStore';
 import { checkPinCodeServiceability, PinCodeServiceability } from '../server/adapters';
@@ -131,8 +132,13 @@ export const InteractiveBoxDetailsPage: React.FC = () => {
   );
   const [chestLidPreview, setChestLidPreview] = useState(false);
   const [actionToast, setActionToast] = useState<string | null>(null);
+  const [selectedCategory, setSelectedCategory] = useState<string>('ALL');
 
   const eligibleProducts = products.filter((p) => p.inclusionStatus === 'INCLUDED_CORE');
+  const displayedProducts =
+    selectedCategory === 'ALL'
+      ? eligibleProducts
+      : eligibleProducts.filter((p) => p.category.toLowerCase() === selectedCategory.toLowerCase());
 
   const handleCheckPin = (e: React.FormEvent) => {
     e.preventDefault();
@@ -400,12 +406,125 @@ export const InteractiveBoxDetailsPage: React.FC = () => {
 
               {/* Secondary Links */}
               <div className="flex flex-wrap items-center justify-between gap-2 pt-2 text-xs font-mono text-[#33D9FF]">
-                <a href="#box-8-sections" className="hover:underline">VIEW BOX DETAILS ↓</a>
+                <a href="#what-could-be-inside" className="hover:underline">WHAT COULD BE INSIDE? ↓</a>
+                <a href="#box-8-sections" className="hover:underline">SPECIFICATION DISCLOSURES ↓</a>
                 <Link to="/how-it-works" className="hover:underline">HOW IT WORKS</Link>
                 <Link to="/rules" className="hover:underline">READ FULL RULES</Link>
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* PROMINENT GUARANTEE SECTION */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+        <GuaranteeCard />
+      </section>
+
+      {/* WHAT COULD BE INSIDE? SECTION */}
+      <section
+        id="what-could-be-inside"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 space-y-10"
+      >
+        <SectionHeader
+          eyebrow="DROP 001 ELIGIBLE HARDWARE COLLECTION"
+          title="WHAT COULD BE INSIDE?"
+          subtitle="Every ₹1,999 Tech Mystery Box contains 2 authentic, factory-sealed electronics drawn exclusively from our verified Drop 001 pool below. Explore the categories and inspect verified reference values."
+        />
+
+        {/* Category Filter Pills */}
+        <div className="flex flex-wrap items-center justify-center gap-2">
+          {[
+            { id: 'ALL', label: 'ALL PRODUCTS' },
+            { id: 'Gaming', label: 'GAMING' },
+            { id: 'Audio', label: 'AUDIO & HI-RES' },
+            { id: 'Smartwatches', label: 'SMARTWATCHES' },
+            { id: 'Accessories', label: 'POWER & ACCESSORIES' },
+          ].map((cat) => (
+            <button
+              key={cat.id}
+              type="button"
+              onClick={() => setSelectedCategory(cat.id)}
+              className={`px-4 py-2 rounded-xl text-xs font-mono uppercase tracking-wider transition-all duration-200 ${
+                selectedCategory.toLowerCase() === cat.id.toLowerCase()
+                  ? 'bg-gradient-to-r from-[#8B2BFF] to-[#D946EF] text-white border border-[#E5A95E]/60 shadow-neon-violet'
+                  : 'bg-[#111525]/80 text-[#C4B5E3] hover:text-white hover:bg-[#171B2C] border border-[rgba(160,170,210,0.14)]'
+              }`}
+            >
+              {cat.label}
+            </button>
+          ))}
+        </div>
+
+        {/* Product Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {displayedProducts.map((product) => (
+            <GlowingCard
+              key={product.id}
+              className="flex flex-col justify-between h-full p-5 hover:border-[#00F0FF]/60 hover:shadow-neon-cyan transition-all group"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2 mb-3">
+                  <span className="px-2 py-0.5 rounded bg-[#42E8AB]/15 border border-[#42E8AB]/35 text-[#42E8AB] font-mono text-[10px] font-semibold">
+                    {product.condition.replace(/_/g, ' ')}
+                  </span>
+                  <span className="font-mono text-[10px] text-[#A6AEC8]">{product.category}</span>
+                </div>
+
+                <div className="h-36 rounded-xl bg-[#080A12] border border-[rgba(160,170,210,0.14)] p-3 mb-4 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+                  <ProductHardwareVisual
+                    type={product.svgIllustrationType}
+                    accentColor={product.heroOrbitPosition?.accentColor || '#8656FF'}
+                  />
+                </div>
+
+                <div className="font-mono text-[10px] text-[#33D9FF] uppercase tracking-wider">
+                  {product.brand}
+                </div>
+                <h3 className="font-display text-base font-bold text-[#F7F8FC] mt-0.5 mb-1.5">
+                  {product.name}
+                </h3>
+                <p className="text-xs text-[#A6AEC8] line-clamp-2 mb-4 leading-relaxed">
+                  {product.shortDescription}
+                </p>
+              </div>
+
+              <div className="pt-3 border-t border-[rgba(160,170,210,0.14)] space-y-3">
+                <div className="flex items-baseline justify-between">
+                  <span className="font-mono text-[10px] text-[#A6AEC8] uppercase">
+                    Verified Ref. Value
+                  </span>
+                  <span className="font-display text-lg font-bold text-[#42E8AB]">
+                    ₹{product.referenceSellingPriceInr.toLocaleString('en-IN')}
+                  </span>
+                </div>
+
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setSelectedProductModal(product)}
+                    className="flex-1 py-2 px-3 rounded-lg bg-[#111525] border border-[#8656FF]/40 text-xs font-mono text-[#F7F8FC] hover:border-[#33D9FF] hover:text-[#33D9FF] transition-colors inline-flex items-center justify-center gap-1.5"
+                  >
+                    <Eye className="w-3.5 h-3.5 text-[#33D9FF]" />
+                    <span>QUICK SPEC</span>
+                  </button>
+                  <Link
+                    to={`/products/${product.slug}`}
+                    className="py-2 px-3 rounded-lg bg-[#8656FF]/20 border border-[#8656FF]/40 text-xs font-mono text-[#33D9FF] hover:bg-[#8656FF]/35 transition-colors"
+                  >
+                    PAGE →
+                  </Link>
+                </div>
+              </div>
+            </GlowingCard>
+          ))}
+        </div>
+
+        {/* Assortment Transparency Note */}
+        <div className="rounded-xl bg-[#080A12] border border-[#D946EF]/25 p-4 text-center max-w-2xl mx-auto">
+          <p className="font-mono text-xs text-[#A6AEC8]">
+            <strong className="text-[#33D9FF]">Assortment Honesty Note:</strong> High-ticket hardware like smartphones and consoles are strictly reserved for future Drop 002 editions to ensure every ₹1,999 customer receives authentic, uncompromised hardware meeting our strict valuation floor.
+          </p>
         </div>
       </section>
 

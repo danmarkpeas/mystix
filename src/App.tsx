@@ -91,7 +91,9 @@ export function App() {
             <Route path="/rules" element={<OfficialRulesPage />} />
             <Route path="/product-authenticity" element={<ProductAuthenticityPage />} />
             <Route path="/shipping-policy" element={<ShippingPolicyPage />} />
+            <Route path="/shipping" element={<ShippingPolicyPage />} />
             <Route path="/returns-refunds" element={<ReturnsAndRefundsPage />} />
+            <Route path="/returns" element={<ReturnsAndRefundsPage />} />
             <Route path="/terms" element={<TermsOfSalePage />} />
             <Route path="/privacy" element={<PrivacyPolicyPage />} />
             <Route path="/contact" element={<ContactAndSupportPage />} />

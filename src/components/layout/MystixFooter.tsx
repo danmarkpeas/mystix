@@ -80,7 +80,7 @@ export const MystixFooter: React.FC = () => {
         )}
 
         {/* Multi-Column Sitemap */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="lg:col-span-2 space-y-4">
             <AnimatedLogo />
             <p className="text-xs leading-relaxed max-w-sm text-[#A6AEC8]">
@@ -98,51 +98,79 @@ export const MystixFooter: React.FC = () => {
             </div>
           </div>
 
+          {/* Group 1: EXPLORE */}
           <div>
-            <h4 className="font-mono text-xs uppercase tracking-wider text-[#F7F8FC] font-bold mb-3.5">
-              Store & Catalog
+            <h4 className="font-mono text-xs uppercase tracking-wider text-[#F7F8FC] font-bold mb-3.5 flex items-center gap-2">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#00F0FF]" />
+              <span>EXPLORE</span>
             </h4>
-            <ul className="space-y-2 text-xs">
-              <li><Link to="/boxes/tech-mystery-box" className="hover:text-[#33D9FF]">The Tech Mystery Box (₹1,999)</Link></li>
-              <li><Link to="/boxes" className="hover:text-[#33D9FF]">All Mystery Box Editions</Link></li>
-              <li><Link to="/products" className="hover:text-[#33D9FF]">Eligible Product Catalog</Link></li>
-              <li><Link to="/how-it-works" className="hover:text-[#33D9FF]">How It Works (5 Steps)</Link></li>
-              <li><Link to="/unboxings" className="hover:text-[#33D9FF]">Verified Unboxings Gallery</Link></li>
-              <li><Link to="/cart" className="hover:text-[#33D9FF]">Shopping Cart</Link></li>
+            <ul className="space-y-2.5 text-xs">
+              <li>
+                <Link to="/boxes/tech-mystery-box" className="hover:text-[#33D9FF] transition-colors">
+                  The Box
+                </Link>
+              </li>
+              <li>
+                <Link to="/how-it-works" className="hover:text-[#33D9FF] transition-colors">
+                  How It Works
+                </Link>
+              </li>
+              <li>
+                <Link to="/unboxings" className="hover:text-[#33D9FF] transition-colors">
+                  Unboxings
+                </Link>
+              </li>
+              <li>
+                <Link to="/faq" className="hover:text-[#33D9FF] transition-colors">
+                  FAQs
+                </Link>
+              </li>
+              <li className="pt-2 border-t border-[rgba(160,170,210,0.1)]">
+                <Link to="/products" className="text-[#A6AEC8] hover:text-[#33D9FF] transition-colors">
+                  Eligible Product Catalog
+                </Link>
+              </li>
             </ul>
           </div>
 
+          {/* Group 2: TRUST & SUPPORT */}
           <div>
-            <h4 className="font-mono text-xs uppercase tracking-wider text-[#F7F8FC] font-bold mb-3.5">
-              Guarantee & Verification
+            <h4 className="font-mono text-xs uppercase tracking-wider text-[#F7F8FC] font-bold mb-3.5 flex items-center gap-2">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#42E8AB]" />
+              <span>TRUST & SUPPORT</span>
             </h4>
-            <ul className="space-y-2 text-xs">
+            <ul className="space-y-2.5 text-xs">
               <li>
                 <Link to="/guarantee" className="text-[#42E8AB] hover:underline inline-flex items-center gap-1">
-                  <span>Valuation Methodology</span>
+                  <span>Our Guarantee</span>
                   <ArrowUpRight className="w-3 h-3" />
                 </Link>
               </li>
-              <li><Link to="/guarantee#verify-box" className="hover:text-[#33D9FF]">Guarantee Verification Lookup</Link></li>
-              <li><Link to="/rules" className="hover:text-[#33D9FF]">Allocation & Assortment Rules</Link></li>
-              <li><Link to="/product-authenticity" className="hover:text-[#33D9FF]">Product Authenticity & BIS</Link></li>
-              <li><Link to="/faq" className="hover:text-[#33D9FF]">20 Transparency FAQs</Link></li>
-              <li><Link to="/track-order" className="hover:text-[#33D9FF]">Order & Shipment Tracking</Link></li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-mono text-xs uppercase tracking-wider text-[#F7F8FC] font-bold mb-3.5">
-              Legal & Customer Care
-            </h4>
-            <ul className="space-y-2 text-xs">
-              <li><Link to="/terms" className="hover:text-[#33D9FF]">Terms of Sale (Draft)</Link></li>
-              <li><Link to="/privacy" className="hover:text-[#33D9FF]">Privacy & Data Protection</Link></li>
-              <li><Link to="/shipping-policy" className="hover:text-[#33D9FF]">Pan-India Shipping Policy</Link></li>
-              <li><Link to="/returns-refunds" className="hover:text-[#33D9FF]">Returns, DOA & Refunds</Link></li>
-              <li><Link to="/grievance" className="hover:text-[#33D9FF]">Consumer Grievance Redressal</Link></li>
-              <li><Link to="/contact" className="hover:text-[#33D9FF]">Contact Support Desk</Link></li>
-              <li><Link to="/about" className="hover:text-[#33D9FF]">About MYSTIX India</Link></li>
+              <li>
+                <Link to="/rules" className="hover:text-[#33D9FF] transition-colors">
+                  Terms & Rules
+                </Link>
+              </li>
+              <li>
+                <Link to="/shipping" className="hover:text-[#33D9FF] transition-colors">
+                  Shipping & Returns
+                </Link>
+              </li>
+              <li>
+                <Link to="/contact" className="hover:text-[#33D9FF] transition-colors">
+                  Contact Us
+                </Link>
+              </li>
+              <li>
+                <Link to="/privacy" className="hover:text-[#33D9FF] transition-colors">
+                  Privacy Policy
+                </Link>
+              </li>
+              <li className="pt-2 border-t border-[rgba(160,170,210,0.1)]">
+                <Link to="/track-order" className="text-[#A6AEC8] hover:text-[#33D9FF] transition-colors">
+                  Order & Shipment Tracking
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

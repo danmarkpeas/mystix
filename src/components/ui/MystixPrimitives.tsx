@@ -139,9 +139,9 @@ export const StockIndicator: React.FC<{ compact?: boolean }> = ({ compact = fals
   );
 };
 
-export const GuaranteeCard: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
+export const GuaranteeCard: React.FC<{ compact?: boolean; className?: string }> = ({ compact = false, className = '' }) => {
   return (
-    <div className="rounded-2xl bg-gradient-to-br from-[#171B2C] via-[#131829] to-[#0D1120] border border-[#42E8AB]/35 p-6 shadow-neon-green relative overflow-hidden">
+    <div className={`rounded-2xl bg-gradient-to-br from-[#171B2C] via-[#131829] to-[#0D1120] border border-[#42E8AB]/35 p-6 shadow-neon-green relative overflow-hidden ${className}`}>
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="flex items-start gap-4">
           <div className="w-12 h-12 rounded-xl bg-[#42E8AB]/15 border border-[#42E8AB]/40 flex items-center justify-center shrink-0 text-[#42E8AB]">
@@ -152,7 +152,7 @@ export const GuaranteeCard: React.FC<{ compact?: boolean }> = ({ compact = false
               <CheckCircle2 className="w-3 h-3" /> VERIFIED RETAIL VALUE FLOOR
             </div>
             <h3 className="font-display text-lg sm:text-xl font-bold text-[#F7F8FC]">
-              ₹1,999 IN. AT LEAST ₹1,999 IN MERCHANDISE VALUE.
+              ₹1,999 IN. ₹1,999+ IN MERCHANDISE VALUE.
             </h3>
             <p className="text-xs sm:text-sm text-[#A6AEC8] mt-1.5 max-w-2xl leading-relaxed">
               Every fulfilled Tech Mystery Box contains authentic physical hardware with a combined
@@ -161,13 +161,22 @@ export const GuaranteeCard: React.FC<{ compact?: boolean }> = ({ compact = false
             </p>
           </div>
         </div>
-        {!compact && (
+        {compact ? (
+          <div className="shrink-0 mt-2 md:mt-0">
+            <Link
+              to="/guarantee"
+              className="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-[#42E8AB]/15 border border-[#42E8AB]/45 text-[#42E8AB] font-mono text-xs font-semibold hover:bg-[#42E8AB]/25 transition-colors"
+            >
+              View Our Guarantee →
+            </Link>
+          </div>
+        ) : (
           <div className="flex flex-col sm:flex-row md:flex-col gap-2 shrink-0">
             <Link
               to="/guarantee"
               className="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-[#42E8AB]/15 border border-[#42E8AB]/45 text-[#42E8AB] font-mono text-xs font-semibold hover:bg-[#42E8AB]/25 transition-colors"
             >
-              VALUATION METHODOLOGY →
+              View Our Guarantee →
             </Link>
             <Link
               to="/rules"

@@ -18,6 +18,7 @@ import { checkPinCodeServiceability } from '../server/adapters';
 import {
   EmptyState,
   GlowingCard,
+  GuaranteeCard,
   NeonButton,
   SectionHeader,
   StockIndicator,
@@ -611,6 +612,9 @@ export const CheckoutPage: React.FC = () => {
                 <span>₹{finalTotal.toLocaleString('en-IN')}</span>
               </div>
             </div>
+
+            {/* Prominent Merchandise Guarantee */}
+            <GuaranteeCard compact />
 
             {/* Mandatory Pre-Checkout Policy Acknowledgments */}
             <div className="space-y-3 text-xs text-[#A6AEC8]">

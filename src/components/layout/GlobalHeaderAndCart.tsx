@@ -22,12 +22,9 @@ import { AnimatedLogo, NeonButton } from '../ui/MystixPrimitives';
 
 const NAV_ITEMS = [
   { label: 'Home', to: '/' },
-  { label: 'Mystery Boxes', to: '/boxes/tech-mystery-box' },
+  { label: 'The Box', to: '/boxes/tech-mystery-box' },
   { label: 'How It Works', to: '/how-it-works' },
-  { label: 'Products', to: '/products' },
-  { label: 'Real Unboxings', to: '/unboxings' },
-  { label: 'Our Guarantee', to: '/guarantee' },
-  { label: 'FAQs', to: '/faq' },
+  { label: 'Unboxings', to: '/unboxings' },
 ];
 
 export const AnnouncementBar: React.FC = () => {
@@ -127,23 +124,37 @@ export const GlobalHeader: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, [location.pathname]);
 
+  // Keyboard accessibility: close mobile menu on Escape key
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && mobileMenuOpen) {
+        setMobileMenuOpen(false);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [mobileMenuOpen]);
+
   return (
     <>
       <AnnouncementBar />
       <header
         className={`sticky top-0 z-40 transition-all duration-300 ${
           scrolled
-            ? 'bg-[#06020E]/92 backdrop-blur-xl border-b border-[#D946EF]/30 shadow-[0_10px_30px_rgba(3,1,9,0.85)] py-3'
-            : 'bg-[#06020E]/70 backdrop-blur-md border-b border-[#D946EF]/15 py-4'
+            ? 'bg-[#06020E]/92 backdrop-blur-xl border-b border-[#D946EF]/30 shadow-[0_10px_30px_rgba(3,1,9,0.85)] py-2.5 sm:py-3'
+            : 'bg-[#06020E]/75 backdrop-blur-md border-b border-[#D946EF]/15 py-3 sm:py-4'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
-          <AnimatedLogo />
+          {/* LEFT: MYSTIX Logo */}
+          <div className="flex items-center shrink-0">
+            <AnimatedLogo />
+          </div>
 
-          {/* Desktop Navigation */}
+          {/* CENTER: Desktop Navigation (Home | The Box | How It Works | Unboxings) */}
           <nav
             aria-label="Primary Navigation"
-            className="hidden xl:flex items-center gap-1 bg-[#0F0722]/90 border border-[#D946EF]/30 rounded-xl p-1"
+            className="hidden md:flex items-center gap-1 bg-[#0F0722]/90 border border-[#D946EF]/30 rounded-xl p-1 shadow-inner shadow-purple-950/40"
           >
             {NAV_ITEMS.map((item) => (
               <NavLink
@@ -151,10 +162,10 @@ export const GlobalHeader: React.FC = () => {
                 to={item.to}
                 end={item.to === '/'}
                 className={({ isActive }) =>
-                  `px-3.5 py-2 rounded-lg text-xs font-display font-semibold tracking-wider uppercase transition-all ${
+                  `px-4 py-2 rounded-lg text-xs font-display font-semibold tracking-wider uppercase transition-all duration-200 ${
                     isActive
-                      ? 'bg-gradient-to-r from-[#8B2BFF] to-[#D946EF] text-white border border-[#E5A95E]/50 shadow-neon-violet'
-                      : 'text-[#C4B5E3] hover:text-white hover:bg-[#160B30]'
+                      ? 'bg-gradient-to-r from-[#8B2BFF] to-[#D946EF] text-white border border-[#E5A95E]/60 shadow-neon-violet'
+                      : 'text-[#C4B5E3] hover:text-white hover:bg-[#160B30] hover:shadow-[0_0_12px_rgba(184,41,255,0.25)]'
                   }`
                 }
               >
@@ -163,12 +174,12 @@ export const GlobalHeader: React.FC = () => {
             ))}
           </nav>
 
-          {/* Right Controls: Account & Cart */}
-          <div className="flex items-center gap-2.5">
+          {/* RIGHT: User Account | Shopping Cart (+ Mobile Hamburger) */}
+          <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
             <Link
               to={currentUser ? '/account' : '/login'}
               aria-label={currentUser ? 'Account Dashboard' : 'Login or Register'}
-              className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-[#0F0722] border border-[#D946EF]/35 text-xs font-mono text-[#FDF8FF] hover:border-[#00F0FF] transition-colors"
+              className="inline-flex items-center gap-2 px-2.5 sm:px-3 py-2 rounded-xl bg-[#0F0722] border border-[#D946EF]/35 text-xs font-mono text-[#FDF8FF] hover:border-[#00F0FF] hover:shadow-[0_0_12px_rgba(0,240,255,0.3)] transition-all"
             >
               <User className="w-4 h-4 text-[#00F0FF]" />
               <span className="hidden sm:inline">
@@ -180,7 +191,7 @@ export const GlobalHeader: React.FC = () => {
               type="button"
               onClick={() => setCartDrawerOpen(true)}
               aria-label={`Open shopping cart (${cartQuantity} items)`}
-              className="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#B829FF]/30 to-[#00F0FF]/20 border border-[#E5A95E]/55 text-xs font-mono font-semibold text-[#FDF8FF] hover:border-[#00F0FF] transition-all"
+              className="relative inline-flex items-center gap-2 px-3 sm:px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#B829FF]/30 to-[#00F0FF]/20 border border-[#E5A95E]/55 text-xs font-mono font-semibold text-[#FDF8FF] hover:border-[#00F0FF] hover:shadow-[0_0_15px_rgba(0,240,255,0.4)] transition-all"
             >
               <ShoppingBag className="w-4 h-4 text-[#E5A95E]" />
               <span className="hidden sm:inline">CART</span>
@@ -194,8 +205,9 @@ export const GlobalHeader: React.FC = () => {
               type="button"
               onClick={() => setMobileMenuOpen((prev) => !prev)}
               aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-navigation-panel"
               aria-label="Toggle mobile navigation menu"
-              className="xl:hidden p-2 rounded-xl bg-[#111525] border border-[rgba(160,170,210,0.2)] text-[#F7F8FC] hover:border-[#33D9FF]"
+              className="md:hidden p-2 rounded-xl bg-[#111525] border border-[rgba(160,170,210,0.2)] text-[#F7F8FC] hover:border-[#33D9FF] hover:text-[#33D9FF] transition-all"
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -204,18 +216,24 @@ export const GlobalHeader: React.FC = () => {
 
         {/* Mobile Slide-Out Navigation */}
         {mobileMenuOpen && (
-          <div className="xl:hidden border-t border-[rgba(160,170,210,0.16)] bg-[#080A12]/98 backdrop-blur-2xl px-4 pt-4 pb-6 mt-3 space-y-2">
-            <div className="grid grid-cols-1 gap-1.5">
+          <div
+            id="mobile-navigation-panel"
+            role="region"
+            aria-label="Mobile Navigation"
+            className="md:hidden border-t border-[rgba(160,170,210,0.16)] bg-[#080A12]/98 backdrop-blur-2xl px-4 pt-4 pb-6 mt-3 space-y-3 animate-fadeIn"
+          >
+            <div className="grid grid-cols-1 gap-2">
               {NAV_ITEMS.map((item) => (
                 <NavLink
                   key={item.to}
                   to={item.to}
                   end={item.to === '/'}
+                  onClick={() => setMobileMenuOpen(false)}
                   className={({ isActive }) =>
-                    `px-4 py-3 rounded-xl font-display text-sm font-semibold uppercase tracking-wider flex items-center justify-between ${
+                    `px-4 py-3 rounded-xl font-display text-sm font-semibold uppercase tracking-wider flex items-center justify-between transition-all ${
                       isActive
-                        ? 'bg-[#8656FF] text-white'
-                        : 'bg-[#111525]/80 text-[#F7F8FC] hover:bg-[#171B2C]'
+                        ? 'bg-gradient-to-r from-[#8B2BFF] to-[#D946EF] text-white border border-[#E5A95E]/50 shadow-neon-violet'
+                        : 'bg-[#111525]/80 text-[#F7F8FC] hover:bg-[#171B2C] border border-[rgba(160,170,210,0.12)]'
                     }`
                   }
                 >
@@ -228,27 +246,17 @@ export const GlobalHeader: React.FC = () => {
             <div className="pt-3 border-t border-[rgba(160,170,210,0.14)] grid grid-cols-2 gap-2 text-xs font-mono">
               <Link
                 to="/track-order"
-                className="px-3 py-2.5 rounded-xl bg-[#111525] border border-[rgba(160,170,210,0.16)] text-center text-[#33D9FF]"
+                onClick={() => setMobileMenuOpen(false)}
+                className="px-3 py-2.5 rounded-xl bg-[#111525] border border-[rgba(160,170,210,0.16)] text-center text-[#33D9FF] hover:border-[#33D9FF]"
               >
                 Track Order
               </Link>
               <Link
                 to="/rules"
-                className="px-3 py-2.5 rounded-xl bg-[#111525] border border-[rgba(160,170,210,0.16)] text-center text-[#A6AEC8]"
+                onClick={() => setMobileMenuOpen(false)}
+                className="px-3 py-2.5 rounded-xl bg-[#111525] border border-[rgba(160,170,210,0.16)] text-center text-[#A6AEC8] hover:text-white"
               >
                 Official Rules
-              </Link>
-              <Link
-                to="/account"
-                className="px-3 py-2.5 rounded-xl bg-[#111525] border border-[rgba(160,170,210,0.16)] text-center text-[#F7F8FC]"
-              >
-                My Account
-              </Link>
-              <Link
-                to="/admin"
-                className="px-3 py-2.5 rounded-xl bg-[#8656FF]/20 border border-[#8656FF]/40 text-center text-[#F7F8FC]"
-              >
-                Admin Console
               </Link>
             </div>
           </div>
