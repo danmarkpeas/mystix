@@ -462,25 +462,17 @@ export const FloatingHologramProduct: React.FC<FloatingHologramProductProps> = (
         </svg>
 
         {/* ===================================================================
-            HOVER PRODUCT-INFO LABEL (Fades in cleanly on hover, hidden when idle)
+            HOVER PRODUCT NAME LABEL (Shows only the product name on hover)
            =================================================================== */}
         <div
-          className={`pointer-events-none absolute left-1/2 -translate-x-1/2 -bottom-11 z-50 whitespace-nowrap px-3 py-1.5 rounded-xl bg-[#0B061A]/95 border border-[#00DFFF]/55 shadow-[0_10px_28px_rgba(0,0,0,0.9),0_0_18px_rgba(168,85,255,0.4)] transition-all duration-200 ${
+          className={`pointer-events-none absolute left-1/2 -translate-x-1/2 -bottom-7 sm:-bottom-8 z-50 whitespace-nowrap px-2.5 py-1 rounded-lg bg-[#0B061A]/95 border border-[#00DFFF]/55 shadow-[0_8px_24px_rgba(0,0,0,0.85),0_0_14px_rgba(168,85,255,0.35)] transition-all duration-200 ${
             hovered
               ? 'opacity-100 translate-y-0 scale-100'
               : 'opacity-0 -translate-y-1 scale-95'
           }`}
         >
-          <div className="font-display text-[11px] font-bold text-[#F9F6FF] tracking-wide leading-tight">
+          <div className="font-display text-[11px] sm:text-xs font-bold text-[#F9F6FF] tracking-wide leading-none">
             {name}
-          </div>
-          {info && (
-            <div className="font-mono text-[9px] text-[#B8A9D9] leading-tight mt-0.5">
-              {info}
-            </div>
-          )}
-          <div className="font-mono text-[9px] font-semibold text-[#00DFFF] mt-0.5">
-            Inspect Product Details →
           </div>
         </div>
       </button>
