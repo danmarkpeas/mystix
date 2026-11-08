@@ -45,7 +45,7 @@ export const AnnouncementBar: React.FC = () => {
   return (
     <aside
       aria-label="Announcement"
-      className="relative z-50 h-[36px] bg-[#0B0B18] border-b border-[#B68AFF]/20 text-[#F5F3FF] flex items-center justify-center overflow-hidden px-4 select-none shadow-[0_1px_15px_rgba(182,138,255,0.08)]"
+      className="relative z-50 h-[28px] sm:h-[34px] md:h-[36px] bg-[#0B0B18] border-b border-[#B68AFF]/20 text-[#F5F3FF] flex items-center justify-center overflow-hidden px-2 sm:px-4 select-none shadow-[0_1px_15px_rgba(182,138,255,0.08)]"
     >
       {/* Subtle gaming light sweep effect across the bar */}
       <div
@@ -57,12 +57,12 @@ export const AnnouncementBar: React.FC = () => {
       />
 
       {/* Center-aligned Announcement Message */}
-      <div className="relative z-10 flex items-center justify-center gap-2 text-center">
-        <Sparkles className="w-3.5 h-3.5 text-[#B68AFF] shrink-0" />
-        <span className="font-mono text-[10px] sm:text-[11px] md:text-xs font-semibold uppercase tracking-[0.16em] sm:tracking-[0.22em] text-[#F5F3FF] drop-shadow-[0_0_12px_rgba(182,138,255,0.35)] truncate">
+      <div className="relative z-10 flex items-center justify-center gap-1.5 sm:gap-2 text-center w-full max-w-7xl mx-auto">
+        <Sparkles className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-[#B68AFF] shrink-0" />
+        <span className="font-mono text-[9.5px] sm:text-[11px] md:text-xs font-semibold uppercase tracking-[0.06em] sm:tracking-[0.18em] text-[#F5F3FF] drop-shadow-[0_0_12px_rgba(182,138,255,0.35)] whitespace-nowrap">
           {announcementMessage}
         </span>
-        <Sparkles className="w-3.5 h-3.5 text-[#B68AFF] shrink-0" />
+        <Sparkles className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-[#B68AFF] shrink-0" />
       </div>
     </aside>
   );
@@ -109,8 +109,8 @@ export const GlobalHeader: React.FC = () => {
       <header
         className={`sticky top-0 z-40 transition-all duration-300 ${
           scrolled
-            ? 'bg-[#06020E]/92 backdrop-blur-xl border-b border-[#D946EF]/30 shadow-[0_10px_30px_rgba(3,1,9,0.85)] py-2.5 sm:py-3'
-            : 'bg-[#06020E]/75 backdrop-blur-md border-b border-[#D946EF]/15 py-3 sm:py-4'
+            ? 'bg-[#06020E]/92 backdrop-blur-xl border-b border-[#D946EF]/30 shadow-[0_10px_30px_rgba(3,1,9,0.85)] py-2 sm:py-2.5'
+            : 'bg-[#06020E]/75 backdrop-blur-md border-b border-[#D946EF]/15 py-2 sm:py-3.5'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
