@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>ऑटो साथी — Auto Saathi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Noto+Sans+Bengali:wght@700&family=Rozha+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Lightweight painted loader -->
+    <div id="loader" class="loader" role="status" aria-live="polite">
+      <div class="loader-card">
+        <div class="loader-wheel" aria-hidden="true"></div>
+        <p class="loader-title">ऑटो साथी</p>
+        <p class="loader-sub">Safar tayyar ho raha hai… <span id="loader-pct">0%</span></p>
+      </div>
+    </div>
+
+    <!-- Fixed full-viewport stage -->
+    <div id="stage" class="stage">
+      <canvas
+        id="scene-canvas"
+        role="img"
+        aria-label="Chapter 1: Priya stands on the street holding her phone, requesting an auto-rickshaw from Raju bhaiya."
+      ></canvas>
+
+      <!-- Atmospheric overlays -->
+      <div class="overlay-sunrays" aria-hidden="true"></div>
+      <div class="overlay-grain" aria-hidden="true"></div>
+      <div class="overlay-vignette" aria-hidden="true"></div>
+
+      <!-- Fixed brand logo top-left -->
+      <header class="brand-sign" aria-label="Auto Saathi">
+        <img
+          src="./assets/auto-saathi-logo.webp"
+          alt="ऑटो साथी Auto Saathi — Indian Auto Booking"
+          class="brand-logo"
+          width="132"
+          height="138"
+        />
+      </header>
+
+      <!-- Top-center floating iPhone Duo foldable hardware (booking & live tracking, no outer background) -->
+      <div class="top-phone-wrap" aria-live="polite">
+        <div class="phone-device phone-duo" role="region" aria-label="Auto Saathi App Live Booking and Tracking">
+          <span class="duo-hinge" aria-hidden="true"></span>
+          <span class="duo-side-btn" aria-hidden="true"></span>
+          <div class="phone-screen">
+            <div class="phone-statusbar">
+              <span class="phone-time">9:41</span>
+              <span id="phone-badge" class="phone-badge phone-badge--marigold">Booking</span>
+              <span class="duo-camera-hole" aria-hidden="true"></span>
+            </div>
+
+            <div class="phone-header">
+              <span class="phone-app-name">Auto Saathi</span>
+              <span id="phone-fare" class="phone-fare">₹80</span>
+            </div>
+
+            <div class="phone-route-box">
+              <div class="phone-loc-row">
+                <span class="loc-dot loc-dot--amber" aria-hidden="true"></span>
+                <span class="loc-text">Ghar (Pickup)</span>
+              </div>
+              <div class="phone-loc-row">
+                <span class="loc-dot loc-dot--dark" aria-hidden="true"></span>
+                <span class="loc-text loc-text--bold">Gandhi Chowk</span>
+              </div>
+            </div>
+
+            <div class="phone-map">
+              <svg class="phone-map-svg" viewBox="0 0 180 84" aria-hidden="true">
+                <rect width="180" height="84" fill="#F3F1EB"/>
+                <rect x="8" y="8" width="38" height="22" rx="3" fill="#E1EFE0"/>
+                <rect x="130" y="52" width="42" height="24" rx="3" fill="#E1EFE0"/>
+                <path d="M0 36 L180 54 M78 0 L62 84" stroke="#FFFFFF" stroke-width="3.5"/>
+                <path
+                  id="phone-route-path"
+                  d="M26 20 Q96 28 152 64"
+                  fill="none"
+                  stroke="#F2A516"
+                  stroke-width="3.5"
+                  stroke-linecap="round"
+                  stroke-dasharray="5 5"
+                />
+                <circle cx="26" cy="20" r="4.5" fill="#F2A516"/>
+                <circle cx="152" cy="64" r="4.5" fill="#1D1A18"/>
+                <g id="phone-auto-marker" transform="translate(26, 20)">
+                  <rect x="-8" y="-5" width="16" height="10" rx="4" fill="#1FA766" stroke="#1D1A18" stroke-width="1.4"/>
+                  <rect x="-5" y="-4" width="10" height="4" rx="1.5" fill="#F2A516"/>
+                </g>
+              </svg>
+              <div id="phone-eta-pill" class="phone-eta-pill">Finding Auto…</div>
+            </div>
+
+            <div class="phone-ride-card">
+              <div class="phone-ride-info">
+                <div id="phone-ride-title" class="phone-ride-title">Auto Rickshaw</div>
+                <div id="phone-ride-sub" class="phone-ride-sub">Nearest auto • 2 min</div>
+              </div>
+              <span id="phone-action-btn" class="phone-action-btn">Book ₹80</span>
+            </div>
+            <div class="duo-home-bar" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vertical dot navigation on the right edge -->
+      <nav class="dot-nav" aria-label="Story chapters and app download">
+        <button type="button" class="dot-btn" data-target="0" aria-label="Chapter 1: Request Auto" aria-current="true"></button>
+        <button type="button" class="dot-btn" data-target="1" aria-label="Chapter 2: Bhaiya Accepts"></button>
+        <button type="button" class="dot-btn" data-target="2" aria-label="Chapter 3: Auto Arrives"></button>
+        <button type="button" class="dot-btn" data-target="3" aria-label="Chapter 4: Ride Through Street"></button>
+        <button type="button" class="dot-btn" data-target="4" aria-label="Chapter 5: Arrive at Gandhi Chowk"></button>
+        <button type="button" class="dot-btn dot-btn--cta" data-target="5" aria-label="Download Auto Saathi App"></button>
+      </nav>
+    </div>
+
+    <!-- 5 sections of 100vh for vertical scroll driving t = 0..4, followed by a brief Gandhi Chowk hold -->
+    <div id="scroll-track" class="scroll-track" aria-hidden="true">
+      <section class="chapter-spacer"></section>
+      <section class="chapter-spacer"></section>
+      <section class="chapter-spacer"></section>
+      <section class="chapter-spacer"></section>
+      <section class="chapter-spacer"></section>
+      <div class="cta-hold-spacer"></div>
+    </div>
+
+    <!-- Post-story grand finale: Scroll-driven Apple iPhone Duo Unfold + Desi App Download CTA -->
+    <div id="cta-scroll-runway" class="cta-scroll-runway">
+    <section id="app-cta" class="app-cta" aria-labelledby="cta-headline">
+      <!-- Top marigold & mango-leaf toran garland + festive mela fairy lights -->
+      <div class="cta-toran" aria-hidden="true">
+        <svg viewBox="0 0 1440 76" preserveAspectRatio="none" class="cta-toran-svg">
+          <defs>
+            <linearGradient id="toranCord" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#F2A516"/>
+              <stop offset="50%" stop-color="#FFE29A"/>
+              <stop offset="100%" stop-color="#F2A516"/>
+            </linearGradient>
+          </defs>
+          <!-- Scalloped festoon cord -->
+          <path d="M0 10 Q180 64 360 14 Q540 64 720 14 Q900 64 1080 14 Q1260 64 1440 10" fill="none" stroke="url(#toranCord)" stroke-width="3.2"/>
+          <!-- Mango leaves along cord -->
+          <g fill="#1FA766" stroke="#15472D" stroke-width="1.2">
+            <ellipse cx="90" cy="36" rx="14" ry="6" transform="rotate(28 90 36)"/>
+            <ellipse cx="180" cy="48" rx="14" ry="6" transform="rotate(0 180 48)"/>
+            <ellipse cx="270" cy="36" rx="14" ry="6" transform="rotate(-28 270 36)"/>
+            <ellipse cx="450" cy="36" rx="14" ry="6" transform="rotate(28 450 36)"/>
+            <ellipse cx="540" cy="48" rx="14" ry="6" transform="rotate(0 540 48)"/>
+            <ellipse cx="630" cy="36" rx="14" ry="6" transform="rotate(-28 630 36)"/>
+            <ellipse cx="810" cy="36" rx="14" ry="6" transform="rotate(28 810 36)"/>
+            <ellipse cx="900" cy="48" rx="14" ry="6" transform="rotate(0 900 48)"/>
+            <ellipse cx="990" cy="36" rx="14" ry="6" transform="rotate(-28 990 36)"/>
+            <ellipse cx="1170" cy="36" rx="14" ry="6" transform="rotate(28 1170 36)"/>
+            <ellipse cx="1260" cy="48" rx="14" ry="6" transform="rotate(0 1260 48)"/>
+            <ellipse cx="1350" cy="36" rx="14" ry="6" transform="rotate(-28 1350 36)"/>
+          </g>
+          <!-- Marigold blooms -->
+          <g stroke="#6B2710" stroke-width="1.3">
+            <circle cx="135" cy="43" r="10" fill="#F2A516"/>
+            <circle cx="225" cy="43" r="10" fill="#E87A14"/>
+            <circle cx="360" cy="18" r="11" fill="#F2A516"/>
+            <circle cx="495" cy="43" r="10" fill="#E87A14"/>
+            <circle cx="585" cy="43" r="10" fill="#F2A516"/>
+            <circle cx="720" cy="18" r="12" fill="#F8C646"/>
+            <circle cx="855" cy="43" r="10" fill="#F2A516"/>
+            <circle cx="945" cy="43" r="10" fill="#E87A14"/>
+            <circle cx="1080" cy="18" r="11" fill="#F2A516"/>
+            <circle cx="1215" cy="43" r="10" fill="#E87A14"/>
+            <circle cx="1305" cy="43" r="10" fill="#F2A516"/>
+          </g>
+          <!-- Twinkling warm mela bulbs -->
+          <g class="cta-bulbs">
+            <circle cx="180" cy="48" r="4.2" fill="#FFF7D6" class="cta-bulb"/>
+            <circle cx="540" cy="48" r="4.2" fill="#FFF7D6" class="cta-bulb cta-bulb--delay"/>
+            <circle cx="900" cy="48" r="4.2" fill="#FFF7D6" class="cta-bulb"/>
+            <circle cx="1260" cy="48" r="4.2" fill="#FFF7D6" class="cta-bulb cta-bulb--delay"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Subtle rangoli mandala watermark & warm lantern glow -->
+      <div class="cta-rangoli" aria-hidden="true">
+        <svg viewBox="0 0 400 400" class="cta-rangoli-svg">
+          <g fill="none" stroke="#F8C646" stroke-width="1.2" opacity="0.22">
+            <circle cx="200" cy="200" r="185" stroke-dasharray="6 6"/>
+            <circle cx="200" cy="200" r="150"/>
+            <circle cx="200" cy="200" r="112" stroke-dasharray="3 5"/>
+            <circle cx="200" cy="200" r="72"/>
+            <polygon points="200,15 245,155 385,200 245,245 200,385 155,245 15,200 155,155"/>
+            <polygon points="200,15 245,155 385,200 245,245 200,385 155,245 15,200 155,155" transform="rotate(45 200 200)"/>
+            <polygon points="200,52 232,168 348,200 232,232 200,348 168,232 52,200 168,168" transform="rotate(22.5 200 200)"/>
+          </g>
+        </svg>
+      </div>
+      <div class="cta-glow" aria-hidden="true"></div>
+
+      <!-- Tasteful drifting marigold petals -->
+      <div class="cta-petals" aria-hidden="true">
+        <span class="cta-petal p1"></span>
+        <span class="cta-petal p2"></span>
+        <span class="cta-petal p3"></span>
+        <span class="cta-petal p4"></span>
+        <span class="cta-petal p5"></span>
+        <span class="cta-petal p6"></span>
+        <span class="cta-petal p7"></span>
+        <span class="cta-petal p8"></span>
+      </div>
+
+      <div class="cta-container">
+        <!-- TOP ZONE: Desi Story Bridge + Headline -->
+        <header class="cta-header cta-reveal cta-reveal--1">
+          <p class="cta-eyebrow">
+            <span class="cta-eyebrow-dot" aria-hidden="true">✦</span>
+            Safar khatam nahin hua — ab Auto Saathi har roz aapke saath
+            <span class="cta-eyebrow-dot" aria-hidden="true">✦</span>
+          </p>
+          <h1 id="cta-headline" class="cta-headline">Aapka apna Auto Saathi</h1>
+          <p class="cta-subheadline">
+            Book an auto in seconds. Fast, local, simple — bilkul apne sheher jaisa.
+          </p>
+          <p class="cta-platform-line">iPhone aur Android dono par available.</p>
+        </header>
+
+        <!-- MIDDLE 3-ZONE SHOWCASE: [iOS QR] [HERO iPHONE DUO] [Android QR] -->
+        <div class="cta-showcase">
+          <!-- LEFT QR CARD: iOS / App Store -->
+          <aside class="cta-qr-card cta-qr-card--ios cta-reveal cta-reveal--4" aria-label="iOS App Store QR Code">
+            <div class="qr-card-corner qr-card-corner--tl" aria-hidden="true"></div>
+            <div class="qr-card-corner qr-card-corner--br" aria-hidden="true"></div>
+            <div class="qr-platform-head">
+              <svg class="qr-platform-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+              </svg>
+              <div>
+                <div class="qr-platform-label">Scan for iPhone</div>
+                <div class="qr-platform-sub">Download on iPhone</div>
+              </div>
+            </div>
+            <div class="qr-frame">
+              <img
+                src="./assets/qr-ios.png"
+                alt="QR code to download Auto Saathi on iPhone from the iOS App Store"
+                class="qr-img"
+                width="160"
+                height="160"
+                loading="lazy"
+              />
+            </div>
+            <p class="qr-helper">Scan to download • iOS</p>
+          </aside>
+
+          <!-- CENTER HERO: Scroll-Driven 3D Foldable Apple iPhone Duo (Closed Single Screen -> Open Duo Screen) -->
+          <div id="cta-phone-duo" class="cta-duo-stage" aria-label="Scroll-animated Apple iPhone Duo unfolding from single screen to full duo screen">
+            <div class="cta-duo-halo" aria-hidden="true"></div>
+
+            <div id="duo-fold-rig" class="duo-fold-rig" style="--fold: 0;">
+              <!-- RIGHT INNER LEAF (Stationary base: right half of unfolded Duo) -->
+              <div class="duo-leaf duo-leaf--right">
+                <div class="duo-bezel duo-bezel--right">
+                  <div class="duo-crease-shadow duo-crease-shadow--right" aria-hidden="true"></div>
+                  <div class="duo-screen duo-screen--right">
+                    <div class="cta-sb">
+                      <span class="cta-sb-pill cta-sb-pill--green">Live Ride</span>
+                      <span class="duo-cam-dot" aria-hidden="true"></span>
+                    </div>
+
+                    <div class="cta-mini-map cta-mini-map--duo">
+                      <svg viewBox="0 0 210 92" class="cta-mini-map-svg" aria-hidden="true">
+                        <rect width="210" height="92" fill="#F6F1E5"/>
+                        <rect x="10" y="10" width="44" height="24" rx="4" fill="#DCECD6"/>
+                        <rect x="150" y="56" width="48" height="26" rx="4" fill="#DCECD6"/>
+                        <path d="M0 44 L210 62 M86 0 L70 92" stroke="#FFFFFF" stroke-width="4"/>
+                        <path
+                          d="M28 24 Q108 26 176 68"
+                          fill="none"
+                          stroke="#1FA766"
+                          stroke-width="3.6"
+                          stroke-linecap="round"
+                          stroke-dasharray="6 5"
+                        />
+                        <circle cx="28" cy="24" r="5" fill="#F2A516" stroke="#3A1D12" stroke-width="1.5"/>
+                        <circle cx="176" cy="68" r="5" fill="#C4512E" stroke="#3A1D12" stroke-width="1.5"/>
+                        <g class="cta-map-auto">
+                          <rect x="-10" y="-6" width="20" height="12" rx="4.5" fill="#1FA766" stroke="#1D1A18" stroke-width="1.5"/>
+                          <rect x="-6.5" y="-5" width="13" height="5" rx="2" fill="#F2A516"/>
+                        </g>
+                      </svg>
+                      <span class="cta-map-pill">2 min away • 1.8 km</span>
+                    </div>
+
+                    <div class="cta-driver-card">
+                      <div class="cta-driver-avatar" aria-hidden="true">
+                        <img src="./assets/auto-saathi-logo.webp" alt="" width="28" height="28"/>
+                      </div>
+                      <div class="cta-driver-meta">
+                        <div class="cta-driver-name">Raju Bhaiya</div>
+                        <div class="cta-driver-auto">AS 01 • ★ 4.9</div>
+                      </div>
+                      <span class="cta-otp-chip">OTP 4821</span>
+                    </div>
+
+                    <div class="cta-offer-card">
+                      <div class="cta-offer-tag">FESTIVE OFFER</div>
+                      <div class="cta-offer-title">PEHLA50 • ₹25 Off</div>
+                      <div class="cta-offer-sub">Pehli safar par pakki bachat!</div>
+                    </div>
+
+                    <div class="cta-home-indicator" aria-hidden="true"></div>
+                  </div>
+                </div>
+                <span class="duo-power-btn" aria-hidden="true"></span>
+              </div>
+
+              <!-- FLIPPING LEAF (Closed Cover Screen on Front Face -> Open Left Duo Half on Back Face) -->
+              <div class="duo-leaf duo-leaf--flip">
+                <!-- FRONT FACE: Single Closed Cover Screen (0.76:1 Apple iPhone Duo proportion) -->
+                <div class="duo-face duo-face--cover">
+                  <span class="duo-hinge-spine" aria-hidden="true"></span>
+                  <div class="duo-bezel duo-bezel--cover">
+                    <div class="cta-glass-sweep" aria-hidden="true"></div>
+                    <div class="duo-screen duo-screen--cover">
+                      <div class="cta-sb">
+                        <span>9:41</span>
+                        <span class="cta-sb-pill cta-sb-pill--gold">Auto Saathi</span>
+                        <span class="duo-cam-dot" aria-hidden="true"></span>
+                      </div>
+
+                      <div class="cta-app-greet">
+                        <div>
+                          <div class="cta-greet-hi">Namaste, Priya! 🙏</div>
+                          <div class="cta-greet-sub">Kahan chalna hai aaj?</div>
+                        </div>
+                        <span class="cta-badge-desi">24×7</span>
+                      </div>
+
+                      <div class="cta-route-card">
+                        <div class="cta-route-row">
+                          <span class="cta-dot cta-dot--pickup" aria-hidden="true"></span>
+                          <span>Ghar (Pickup)</span>
+                        </div>
+                        <div class="cta-route-divider" aria-hidden="true"></div>
+                        <div class="cta-route-row cta-route-row--dest">
+                          <span class="cta-dot cta-dot--drop" aria-hidden="true"></span>
+                          <span>Gandhi Chowk</span>
+                        </div>
+                      </div>
+
+                      <div class="cta-mini-map">
+                        <svg viewBox="0 0 210 74" class="cta-mini-map-svg cta-mini-map-svg--compact" aria-hidden="true">
+                          <rect width="210" height="74" fill="#F6F1E5"/>
+                          <rect x="10" y="8" width="44" height="20" rx="4" fill="#DCECD6"/>
+                          <rect x="150" y="44" width="48" height="22" rx="4" fill="#DCECD6"/>
+                          <path d="M0 36 L210 50 M86 0 L70 74" stroke="#FFFFFF" stroke-width="4"/>
+                          <path d="M28 20 Q108 22 176 54" fill="none" stroke="#1FA766" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 5"/>
+                          <circle cx="28" cy="20" r="4.5" fill="#F2A516" stroke="#3A1D12" stroke-width="1.4"/>
+                          <circle cx="176" cy="54" r="4.5" fill="#C4512E" stroke="#3A1D12" stroke-width="1.4"/>
+                        </svg>
+                        <span class="cta-map-pill">Nearest Auto • 2 min</span>
+                      </div>
+
+                      <div class="cta-vehicle-pick">
+                        <div>
+                          <div class="cta-veh-name">Auto Rickshaw</div>
+                          <div class="cta-veh-meta">Safe • Local Meter</div>
+                        </div>
+                        <div class="cta-veh-price">₹80</div>
+                      </div>
+
+                      <div class="cta-book-btn" aria-hidden="true">Book Auto Now →</div>
+                      <div class="cta-home-indicator" aria-hidden="true"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- BACK FACE: Open Left Half of Unfolded Apple iPhone Duo -->
+                <div class="duo-face duo-face--inner-left">
+                  <div class="duo-bezel duo-bezel--left">
+                    <div class="duo-crease-shadow duo-crease-shadow--left" aria-hidden="true"></div>
+                    <div class="duo-screen duo-screen--left">
+                      <div class="cta-sb">
+                        <span>9:41</span>
+                        <span class="cta-sb-pill cta-sb-pill--gold">Auto Saathi</span>
+                      </div>
+
+                      <div class="cta-app-greet">
+                        <div>
+                          <div class="cta-greet-hi">Namaste, Priya! 🙏</div>
+                          <div class="cta-greet-sub">Kahan chalna hai aaj?</div>
+                        </div>
+                        <span class="cta-badge-desi">24×7</span>
+                      </div>
+
+                      <div class="cta-route-card">
+                        <div class="cta-route-row">
+                          <span class="cta-dot cta-dot--pickup" aria-hidden="true"></span>
+                          <span>Ghar (Pickup)</span>
+                        </div>
+                        <div class="cta-route-divider" aria-hidden="true"></div>
+                        <div class="cta-route-row cta-route-row--dest">
+                          <span class="cta-dot cta-dot--drop" aria-hidden="true"></span>
+                          <span>Gandhi Chowk</span>
+                        </div>
+                      </div>
+
+                      <div class="cta-vehicle-pick">
+                        <div>
+                          <div class="cta-veh-name">Auto Rickshaw</div>
+                          <div class="cta-veh-meta">Verified Bhaiya • 2 min</div>
+                        </div>
+                        <div class="cta-veh-price">₹80</div>
+                      </div>
+
+                      <div class="cta-fare-summary">
+                        <div class="cta-fare-row">
+                          <span>Metered Auto Fare</span>
+                          <strong>₹80</strong>
+                        </div>
+                        <div class="cta-fare-row cta-fare-row--accent">
+                          <span>Zero Surge • Local Rate</span>
+                          <span>✓</span>
+                        </div>
+                      </div>
+
+                      <div class="cta-book-btn" aria-hidden="true">Book Auto Now →</div>
+                      <div class="cta-home-indicator" aria-hidden="true"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT QR CARD: Android / Google Play -->
+          <aside class="cta-qr-card cta-qr-card--android cta-reveal cta-reveal--5" aria-label="Android Google Play QR Code">
+            <div class="qr-card-corner qr-card-corner--tl" aria-hidden="true"></div>
+            <div class="qr-card-corner qr-card-corner--br" aria-hidden="true"></div>
+            <div class="qr-platform-head">
+              <svg class="qr-platform-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.61-1.2V3.014c0-.49.24-.92.61-1.2zm11.24 11.24l2.74 2.74-11.55 6.57 8.81-9.31zm3.76-3.76l2.33 1.32c.78.44.78 1.56 0 2l-2.33 1.32-2.71-2.32 2.71-2.32zM6.04 1.64l11.55 6.57-2.74 2.74-8.81-9.31z"/>
+              </svg>
+              <div>
+                <div class="qr-platform-label">Scan for Android</div>
+                <div class="qr-platform-sub">Download on Android</div>
+              </div>
+            </div>
+            <div class="qr-frame">
+              <img
+                src="./assets/qr-android.png"
+                alt="QR code to download Auto Saathi on Android from Google Play"
+                class="qr-img"
+                width="160"
+                height="160"
+                loading="lazy"
+              />
+            </div>
+            <p class="qr-helper">Scan to download • Android</p>
+          </aside>
+        </div>
+
+        <!-- BOTTOM ZONE: Store CTA Buttons + Desi Closer -->
+        <footer class="cta-footer cta-reveal cta-reveal--6">
+          <div class="cta-buttons">
+            <a
+              href="https://apps.apple.com/app/auto-saathi"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cta-store-btn cta-store-btn--ios"
+              aria-label="Available on iOS App Store"
+            >
+              <svg class="cta-store-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+              </svg>
+              <span>
+                <small>Available on iOS</small>
+                <strong>App Store</strong>
+              </span>
+            </a>
+            <a
+              href="https://play.google.com/store/apps/details?id=in.autosaathi.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cta-store-btn cta-store-btn--android"
+              aria-label="Available on Android Google Play"
+            >
+              <svg class="cta-store-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.61-1.2V3.014c0-.49.24-.92.61-1.2zm11.24 11.24l2.74 2.74-11.55 6.57 8.81-9.31zm3.76-3.76l2.33 1.32c.78.44.78 1.56 0 2l-2.33 1.32-2.71-2.32 2.71-2.32zM6.04 1.64l11.55 6.57-2.74 2.74-8.81-9.31z"/>
+              </svg>
+              <span>
+                <small>Available on Android</small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+          </div>
+
+          <div class="cta-closer-row">
+            <p class="cta-closer-line">Ek scan, aur safar shuru.</p>
+            <button type="button" id="cta-replay-btn" class="cta-replay-btn" aria-label="Replay story from the beginning">
+              ↑ Replay Safar
+            </button>
+          </div>
+        </footer>
+      </div>
+    </section>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

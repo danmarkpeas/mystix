@@ -1,0 +1,281 @@
+/* Fluid responsive base */
+html {
+  font-size: calc(16 * (100vw / 1440));
+}
+
+@media (max-width: 479px) {
+  html {
+    font-size: calc(16 * (100vw / 390));
+  }
+}
+
+@media (min-width: 1440px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+img {
+  height: auto;
+  vertical-align: middle;
+  font-style: italic;
+  background-repeat: no-repeat;
+  background-size: cover;
+  shape-margin: 0.75rem;
+}
+
+.w-richtext > :first-child {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.w-richtext > :last-child,
+.w-richtext ol li:last-child,
+.w-richtext ul li:last-child {
+  margin-bottom: 0;
+}
+
+a,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+[text-style-3lines] {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+[text-style-2lines] {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+input:autofill,
+input:autofill:hover,
+input:autofill:focus,
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  text-fill-color: var(--_colors---white);
+  -webkit-text-fill-color: var(--_colors---white);
+  caret-color: var(--_colors---white);
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.line-mask,
+.title-line {
+  padding-bottom: 12px;
+  margin-bottom: -12px;
+}
+
+:is(a, button, .w-dropdown-toggle):focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 1px;
+  transition: outline 0s;
+}
+
+/* Home page custom section styles */
+.services-sticky {
+  height: 100vh;
+  max-height: 64rem;
+}
+.services__card-wrap {
+  transform: translateY(200%);
+}
+.services__card-wrap:not(:first-child) {
+  margin-top: calc(-100% - 5rem);
+}
+
+@media (max-width: 479px) {
+  .services-sticky {
+    height: 100svh;
+    max-height: 100svh;
+  }
+
+  .services__card-wrap:not(:first-child) {
+    margin-top: calc(-55% - 3rem);
+  }
+}
+
+.standards-sticky {
+  height: 100svh;
+  max-height: 58.13rem;
+}
+
+.standards__step {
+  height: 100% !important;
+}
+
+@media (max-width: 479px) {
+  .standards__step {
+    height: 31.875rem !important;
+    max-height: 100svh;
+  }
+
+  .standards__step:not(:first-child) {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.standards__wrap {
+  flex-flow: row !important;
+}
+
+.hero__img-wrap {
+  --mask: url(/hero-symbol-mask.svg);
+  --mask-position: center center;
+  --mask-size: auto calc(100% * var(--hero-mask-size));
+  -webkit-mask-image: var(--mask);
+  -webkit-mask-position: var(--mask-position);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: var(--mask-size);
+  mask-image: var(--mask);
+  mask-position: var(--mask-position);
+  mask-repeat: no-repeat;
+  mask-size: var(--mask-size);
+}
+
+@media (min-width: 480px) and (orientation: portrait) {
+  .hero__img-wrap {
+    height: 50%;
+    transform: translate(0rem, 15rem);
+  }
+}
+
+@keyframes supCircleSpin {
+  from {
+    transform: rotate(-22deg);
+  }
+  to {
+    transform: rotate(338deg);
+  }
+}
+
+.hero__circle-text-img {
+  animation: supCircleSpin 10s linear infinite;
+}
+
+/* Navbar drawer open/close state */
+.w-nav[data-collapse="all"] .w-nav-menu.is-open {
+  display: block;
+  top: 100%;
+  z-index: 10;
+  animation: navDropdownIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes navDropdownIn {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.burger.w--open .burger-open {
+  opacity: 0;
+}
+
+.burger.w--open .burger-close {
+  opacity: 1;
+}
+
+.burger-open,
+.burger-close {
+  transition: opacity 0.25s ease;
+}
+
+/* Subpage hero entrance animations */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes navSlideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.subpage-anim [anim-hero-content] {
+  animation: fadeSlideUp 0.5s ease-out 0.1s both;
+}
+
+.subpage-anim [anim-hero-content="2"] {
+  animation-delay: 0.2s;
+}
+
+.subpage-anim [anim-hero-content="3"] {
+  animation-delay: 0.3s;
+}
+
+.subpage-anim [anim-hero-img] {
+  animation: fadeIn 0.5s ease-out 0.4s both;
+}
+
+.subpage-anim [anim-hero-nav] {
+  animation: navSlideDown 0.5s ease-out 0.6s both;
+}
+
+/* Careers page select & quiz */
+select.filter-input {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url('https://cdn.prod.website-files.com/6a21dc7485319748e7e5968f/6a2abca304da98ac6339eeec_Vector 25.svg');
+  background-repeat: no-repeat;
+  background-position: 92% center;
+  background-size: 1.13rem;
+}
+
+select.filter-input option {
+  color: black;
+  font-size: 1rem !important;
+  text-transform: capitalize !important;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

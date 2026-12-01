@@ -1,0 +1,405 @@
+{
+  "version": "1.0.0",
+  "project": "Auto Saathi",
+  "masterTempoBpm": 100,
+  "musicalKey": "D Major Pentatonic (Bhupali-inspired)",
+  "dialogueCount": 11,
+  "assets": [
+    {
+      "id": "ui_dark_booking_request",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.34,
+      "loop": false,
+      "origin": "original-webaudio-synth",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_dark_driver_accepted",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.36,
+      "loop": false,
+      "origin": "original-webaudio-synth",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_dark_driver_arrived",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.3,
+      "loop": false,
+      "origin": "original-webaudio-synth",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_dark_cancel_sheet",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.32,
+      "loop": false,
+      "origin": "original-webaudio-synth",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_dark_cancel_tap",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.3,
+      "loop": false,
+      "origin": "original-webaudio-synth",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_dark_ride_cancelled",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.36,
+      "loop": false,
+      "origin": "original-webaudio-synth",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_as_tap",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.32,
+      "loop": false,
+      "origin": "original-webaudio-synth",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "brand_splash_signature",
+      "format": "webaudio-native",
+      "bus": "cinematic",
+      "gain": 0.36,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_as_booking_request",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.34,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "brand_accept_chime",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.36,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_as_arrived",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.32,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_as_destination_reached",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.34,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_as_ride_completed",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.32,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_as_payment_processing",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.22,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "brand_payment_success",
+      "format": "webaudio-native",
+      "bus": "cinematic",
+      "gain": 0.4,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_as_rating_stars",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.28,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "ui_as_done",
+      "format": "webaudio-native",
+      "bus": "ui",
+      "gain": 0.3,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "cinematic_final_reveal",
+      "format": "webaudio-native",
+      "bus": "cinematic",
+      "gain": 0.34,
+      "loop": false,
+      "origin": "original-auto-saathi-motif",
+      "license": "project-owned",
+      "status": "live"
+    },
+    {
+      "id": "scene1-deepa",
+      "path": "./audio/dialogue/deepa/scene1-deepa.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "scene3a-driver",
+      "path": "./audio/dialogue/first-driver/scene3a-driver.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "scene3b-deepa",
+      "path": "./audio/dialogue/deepa/scene3b-deepa.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "scene4-deepa",
+      "path": "./audio/dialogue/deepa/scene4-deepa.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "scene6a-raju",
+      "path": "./audio/dialogue/raju/scene6a-raju.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "scene6b-deepa",
+      "path": "./audio/dialogue/deepa/scene6b-deepa.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "scene6c-raju",
+      "path": "./audio/dialogue/raju/scene6c-raju.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "scene7a-raju",
+      "path": "./audio/dialogue/raju/scene7a-raju.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "scene7b-deepa",
+      "path": "./audio/dialogue/deepa/scene7b-deepa.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "scene9a-deepa",
+      "path": "./audio/dialogue/deepa/scene9a-deepa.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "scene9b-raju",
+      "path": "./audio/dialogue/raju/scene9b-raju.mp3",
+      "bus": "dialogue",
+      "gain": 0.9,
+      "loop": false,
+      "status": "live",
+      "origin": "user-provided-studio-voice"
+    },
+    {
+      "id": "music_bansuri",
+      "path": "./audio/music/stems/music_bansuri.mp3",
+      "bus": "music",
+      "gain": 0.22,
+      "loop": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "music_tanpura",
+      "path": "./audio/music/stems/music_tanpura.mp3",
+      "bus": "music",
+      "gain": 0.22,
+      "loop": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "music_sitar",
+      "path": "./audio/music/stems/music_sitar.mp3",
+      "bus": "music",
+      "gain": 0.22,
+      "loop": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "music_tabla",
+      "path": "./audio/music/stems/music_tabla.mp3",
+      "bus": "music",
+      "gain": 0.22,
+      "loop": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "music_dholak",
+      "path": "./audio/music/stems/music_dholak.mp3",
+      "bus": "music",
+      "gain": 0.22,
+      "loop": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "music_assamese_accent",
+      "path": "./audio/music/stems/music_assamese_accent.mp3",
+      "bus": "music",
+      "gain": 0.22,
+      "loop": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "music_finale",
+      "path": "./audio/music/finale/music_finale.mp3",
+      "bus": "music",
+      "gain": 0.24,
+      "loop": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "black_auto_engine_idle",
+      "path": "./audio/vehicles/black-auto/engine_idle.mp3",
+      "bus": "vehicle",
+      "gain": 0.22,
+      "loop": true,
+      "spatial": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "black_auto_engine_drive",
+      "path": "./audio/vehicles/black-auto/engine_drive.mp3",
+      "bus": "vehicle",
+      "gain": 0.25,
+      "loop": true,
+      "spatial": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "green_auto_engine_idle",
+      "path": "./audio/vehicles/green-auto/engine_idle.mp3",
+      "bus": "vehicle",
+      "gain": 0.22,
+      "loop": true,
+      "spatial": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "green_auto_engine_drive",
+      "path": "./audio/vehicles/green-auto/engine_drive.mp3",
+      "bus": "vehicle",
+      "gain": 0.25,
+      "loop": true,
+      "spatial": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "ambience_residential",
+      "path": "./audio/ambience/residential/daytime_residential.mp3",
+      "bus": "ambience",
+      "gain": 0.18,
+      "loop": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "ambience_bazaar",
+      "path": "./audio/ambience/bazaar/daytime_bazaar.mp3",
+      "bus": "ambience",
+      "gain": 0.18,
+      "loop": true,
+      "status": "missing_external_recording"
+    },
+    {
+      "id": "foley_boarding_step",
+      "path": "./audio/foley/boarding/deepa_boarding_step.mp3",
+      "bus": "foley",
+      "gain": 0.2,
+      "loop": false,
+      "spatial": true,
+      "status": "missing_external_recording"
+    }
+  ]
+}
